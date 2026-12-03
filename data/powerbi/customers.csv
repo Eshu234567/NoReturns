@@ -1,0 +1,851 @@
+customer_id,age,gender,country,traffic_source,created_at
+1,22,M,United States,Search,2024-10-05
+2,58,F,United States,Search,2024-05-04
+3,52,M,United States,Search,2024-11-16
+4,40,F,France,Search,2024-05-16
+5,40,M,China,Search,2024-04-04
+6,62,M,United States,Search,2024-02-18
+7,22,M,United States,Email,2024-11-03
+8,54,M,United States,Display,2024-04-18
+9,28,M,China,Display,2024-10-23
+10,22,F,Germany,Organic,2024-02-01
+11,45,F,Germany,Organic,2024-07-01
+12,68,F,United States,Search,2024-06-05
+13,56,F,United States,Email,2024-06-09
+14,57,M,United Kingdom,Email,2024-03-02
+15,55,M,United Kingdom,Facebook,2024-01-27
+16,58,M,United Kingdom,Facebook,2024-05-06
+17,44,F,China,Search,2024-06-20
+18,24,M,United Kingdom,Email,2024-10-16
+19,61,F,United States,Email,2024-06-17
+20,41,F,United States,Search,2024-03-30
+21,44,M,United States,Display,2024-04-05
+22,37,M,United States,Search,2024-08-11
+23,27,M,United States,Display,2024-06-08
+24,66,F,Brazil,Email,2024-11-24
+25,58,M,United States,Search,2024-06-09
+26,51,F,United States,Organic,2024-07-25
+27,38,M,United Kingdom,Search,2024-01-24
+28,60,M,Brazil,Email,2024-03-11
+29,46,F,United States,Email,2024-11-06
+30,41,F,Spain,Organic,2024-05-05
+31,41,F,Germany,Facebook,2024-06-02
+32,29,M,China,Search,2024-08-03
+33,22,F,China,Search,2024-01-22
+34,46,M,United States,Search,2024-07-03
+35,64,M,Germany,Search,2024-05-06
+36,21,M,United States,Search,2024-02-24
+37,62,F,Germany,Search,2024-06-01
+38,61,M,China,Search,2024-06-12
+39,32,F,United States,Search,2024-03-09
+40,50,M,United States,Facebook,2024-07-17
+41,26,M,China,Search,2024-09-29
+42,57,M,United Kingdom,Facebook,2024-04-07
+43,54,M,United States,Search,2024-12-18
+44,36,F,Brazil,Search,2024-08-11
+45,21,F,France,Organic,2024-10-09
+46,68,F,United Kingdom,Search,2024-01-26
+47,41,F,United Kingdom,Search,2024-10-07
+48,64,F,United States,Organic,2024-05-02
+49,53,F,Spain,Search,2024-09-16
+50,58,F,United States,Search,2024-10-20
+51,57,F,France,Organic,2024-04-01
+52,28,F,United States,Search,2024-04-04
+53,36,M,United Kingdom,Facebook,2024-01-22
+54,42,M,United States,Search,2024-08-08
+55,43,F,United States,Display,2024-10-09
+56,20,F,Spain,Email,2024-05-29
+57,46,F,United Kingdom,Display,2024-02-28
+58,26,M,United Kingdom,Facebook,2024-04-25
+59,56,F,Australia,Search,2024-05-27
+60,53,F,Australia,Organic,2024-11-30
+61,65,F,France,Search,2024-02-15
+62,56,F,United States,Email,2024-05-05
+63,37,F,China,Organic,2024-08-20
+64,68,M,France,Search,2024-03-27
+65,39,M,United States,Display,2024-11-18
+66,34,M,United States,Search,2024-11-27
+67,65,M,Spain,Organic,2024-05-18
+68,37,M,United Kingdom,Email,2024-09-29
+69,21,F,United Kingdom,Search,2024-10-02
+70,42,M,Australia,Organic,2024-09-05
+71,59,M,China,Email,2024-03-09
+72,27,F,United States,Search,2024-01-19
+73,42,M,United States,Organic,2024-05-06
+74,24,F,United States,Search,2024-02-17
+75,53,F,United States,Organic,2024-04-16
+76,42,M,Spain,Search,2024-08-20
+77,35,M,Spain,Display,2024-08-02
+78,29,M,United States,Facebook,2024-03-17
+79,47,F,United States,Search,2024-01-07
+80,52,F,France,Search,2024-03-23
+81,66,M,United States,Organic,2024-06-15
+82,40,F,United Kingdom,Email,2024-10-11
+83,26,M,United Kingdom,Search,2024-05-13
+84,61,F,Brazil,Search,2024-04-14
+85,50,F,United States,Search,2024-07-20
+86,54,F,China,Display,2024-01-27
+87,23,M,United States,Search,2024-03-23
+88,34,F,China,Facebook,2024-01-14
+89,57,F,United States,Search,2024-07-10
+90,61,F,United Kingdom,Display,2024-06-10
+91,40,F,United Kingdom,Search,2024-07-31
+92,59,F,United States,Search,2024-08-13
+93,61,M,United States,Display,2024-05-24
+94,38,F,United States,Display,2024-11-13
+95,64,M,United States,Search,2024-12-01
+96,32,M,United States,Search,2024-02-10
+97,30,F,Germany,Search,2024-12-01
+98,53,F,United States,Search,2024-03-12
+99,51,M,Spain,Search,2024-03-31
+100,25,F,Australia,Facebook,2024-07-12
+101,61,F,United States,Search,2024-01-11
+102,28,M,China,Email,2024-05-12
+103,59,M,France,Search,2024-03-12
+104,18,M,China,Search,2024-06-25
+105,59,F,United States,Organic,2024-10-24
+106,58,M,United States,Search,2024-12-03
+107,58,M,United States,Organic,2024-03-18
+108,52,F,United Kingdom,Search,2024-07-17
+109,42,M,Australia,Display,2024-06-22
+110,54,F,Australia,Email,2024-05-31
+111,32,F,United States,Facebook,2024-08-18
+112,58,F,Brazil,Search,2024-12-27
+113,46,F,United States,Search,2024-05-27
+114,41,F,Germany,Search,2024-01-24
+115,44,M,United States,Organic,2024-11-30
+116,47,M,Germany,Search,2024-12-06
+117,19,M,Spain,Search,2024-04-27
+118,25,M,United States,Search,2024-07-02
+119,30,M,United States,Search,2024-11-10
+120,23,F,Spain,Search,2024-07-02
+121,40,F,United States,Search,2024-06-24
+122,52,F,United Kingdom,Search,2024-12-02
+123,52,F,Germany,Organic,2024-10-29
+124,42,M,United Kingdom,Search,2024-07-04
+125,62,F,United States,Search,2024-02-28
+126,47,F,United States,Organic,2024-06-09
+127,22,F,United States,Email,2024-09-03
+128,57,F,Australia,Search,2024-04-09
+129,47,M,United States,Organic,2024-07-15
+130,51,F,United States,Display,2024-08-28
+131,47,F,United States,Organic,2024-02-01
+132,46,F,Australia,Facebook,2024-07-26
+133,22,F,United States,Email,2024-09-26
+134,47,M,France,Search,2024-03-19
+135,59,F,Brazil,Search,2024-07-19
+136,33,F,Spain,Organic,2024-09-15
+137,49,F,Australia,Display,2024-01-17
+138,19,M,France,Search,2024-08-23
+139,36,M,Germany,Search,2024-04-04
+140,40,M,United States,Organic,2024-05-25
+141,69,M,Spain,Search,2024-08-24
+142,29,M,United Kingdom,Email,2024-01-02
+143,32,F,United Kingdom,Organic,2024-01-07
+144,39,F,France,Email,2024-06-12
+145,69,F,Australia,Facebook,2024-12-12
+146,62,F,Brazil,Organic,2024-01-03
+147,19,M,United Kingdom,Organic,2024-10-14
+148,30,F,United Kingdom,Email,2024-01-28
+149,60,M,United States,Facebook,2024-06-27
+150,21,M,United States,Facebook,2024-06-06
+151,62,F,United States,Search,2024-06-19
+152,32,M,United States,Organic,2024-01-30
+153,65,M,United States,Search,2024-10-02
+154,33,M,Spain,Facebook,2024-04-10
+155,40,F,United States,Organic,2024-10-08
+156,52,F,Germany,Search,2024-08-27
+157,24,F,China,Search,2024-07-20
+158,46,F,United States,Search,2024-04-22
+159,44,F,United States,Email,2024-08-26
+160,58,M,United States,Search,2024-12-30
+161,69,M,Australia,Search,2024-12-02
+162,52,F,United States,Facebook,2024-11-30
+163,39,F,United Kingdom,Email,2024-03-21
+164,39,F,Germany,Search,2024-08-01
+165,39,F,Australia,Search,2024-05-25
+166,60,M,United States,Display,2024-12-18
+167,34,F,United States,Email,2024-12-12
+168,26,F,United States,Organic,2024-11-12
+169,35,M,United States,Search,2024-02-29
+170,19,F,United States,Search,2024-04-26
+171,23,F,United Kingdom,Search,2024-09-16
+172,22,M,Germany,Email,2024-09-30
+173,58,M,United Kingdom,Search,2024-05-07
+174,55,M,China,Search,2024-02-19
+175,54,M,United States,Email,2024-02-19
+176,42,F,Spain,Display,2024-09-06
+177,55,M,China,Email,2024-06-14
+178,26,M,France,Search,2024-06-28
+179,64,M,Germany,Search,2024-10-24
+180,44,M,United States,Search,2024-01-07
+181,66,M,United States,Search,2024-10-02
+182,25,M,United States,Organic,2024-04-10
+183,43,F,United States,Search,2024-12-05
+184,54,M,Germany,Organic,2024-12-14
+185,43,F,United States,Facebook,2024-07-02
+186,41,M,Spain,Display,2024-04-25
+187,26,M,United Kingdom,Search,2024-03-26
+188,37,M,United States,Search,2024-03-07
+189,30,M,United States,Search,2024-12-30
+190,33,F,China,Search,2024-03-09
+191,53,M,China,Search,2024-06-11
+192,50,M,United States,Search,2024-06-23
+193,49,F,United States,Email,2024-09-04
+194,36,F,Brazil,Search,2024-11-03
+195,67,F,United States,Facebook,2024-07-22
+196,22,M,Germany,Search,2024-10-03
+197,35,F,United States,Search,2024-07-25
+198,24,M,United States,Search,2024-06-08
+199,35,F,United Kingdom,Search,2024-02-27
+200,68,M,United Kingdom,Search,2024-03-17
+201,37,F,United Kingdom,Display,2024-06-06
+202,65,M,United States,Search,2024-01-17
+203,43,F,Australia,Search,2024-04-25
+204,54,M,United Kingdom,Organic,2024-06-17
+205,41,M,United Kingdom,Search,2024-06-21
+206,31,M,United States,Organic,2024-10-24
+207,57,M,United States,Search,2024-12-19
+208,68,F,China,Facebook,2024-09-23
+209,31,F,United States,Search,2024-01-30
+210,58,F,China,Search,2024-05-29
+211,31,F,United States,Organic,2024-09-23
+212,55,M,Australia,Facebook,2024-08-05
+213,59,M,United Kingdom,Search,2024-06-16
+214,41,M,France,Organic,2024-06-08
+215,56,M,United Kingdom,Search,2024-05-28
+216,32,M,United States,Search,2024-07-30
+217,22,M,Spain,Search,2024-03-06
+218,23,F,China,Email,2024-07-07
+219,41,F,Spain,Search,2024-03-16
+220,64,M,United States,Email,2024-09-05
+221,24,M,China,Search,2024-11-11
+222,41,F,France,Facebook,2024-07-04
+223,54,F,China,Facebook,2024-05-21
+224,28,M,United States,Search,2024-12-09
+225,55,F,China,Search,2024-08-28
+226,33,F,China,Search,2024-06-05
+227,60,M,Australia,Facebook,2024-01-11
+228,48,M,United States,Search,2024-01-06
+229,46,F,United States,Organic,2024-03-21
+230,27,M,Spain,Search,2024-03-27
+231,42,F,United Kingdom,Email,2024-09-20
+232,62,M,Brazil,Search,2024-07-01
+233,19,F,United Kingdom,Organic,2024-12-30
+234,57,M,United States,Display,2024-07-16
+235,43,F,Brazil,Search,2024-11-25
+236,55,F,United States,Facebook,2024-07-20
+237,52,M,United States,Search,2024-05-10
+238,40,F,China,Search,2024-09-17
+239,34,F,Brazil,Facebook,2024-06-13
+240,50,F,France,Organic,2024-04-10
+241,25,M,United States,Organic,2024-06-21
+242,48,M,United States,Search,2024-08-30
+243,22,M,Australia,Search,2024-05-17
+244,51,F,United States,Search,2024-09-13
+245,50,F,United States,Organic,2024-12-23
+246,22,F,United States,Search,2024-05-30
+247,57,M,United Kingdom,Search,2024-04-17
+248,39,M,France,Search,2024-05-26
+249,58,M,Brazil,Search,2024-11-01
+250,20,M,Brazil,Search,2024-03-06
+251,27,F,United States,Search,2024-12-21
+252,43,M,United States,Facebook,2024-05-31
+253,27,F,United Kingdom,Organic,2024-11-03
+254,35,F,United States,Search,2024-10-14
+255,52,F,United States,Organic,2024-10-13
+256,25,F,United States,Facebook,2024-11-27
+257,53,F,United States,Search,2024-03-08
+258,23,F,United Kingdom,Search,2024-08-04
+259,27,F,Brazil,Search,2024-02-06
+260,48,M,United States,Search,2024-04-19
+261,59,F,United Kingdom,Email,2024-01-15
+262,26,F,Spain,Display,2024-09-06
+263,33,M,Brazil,Search,2024-08-09
+264,66,M,Spain,Email,2024-09-27
+265,69,M,United States,Search,2024-03-05
+266,48,F,Spain,Organic,2024-05-01
+267,41,M,United States,Email,2024-09-03
+268,36,F,United States,Search,2024-10-28
+269,49,F,United States,Search,2024-11-19
+270,48,M,United Kingdom,Organic,2024-01-27
+271,33,F,United States,Display,2024-05-26
+272,19,M,United States,Search,2024-01-04
+273,25,M,Brazil,Search,2024-10-25
+274,67,M,United States,Search,2024-02-14
+275,39,F,United States,Organic,2024-10-27
+276,43,F,United States,Organic,2024-02-26
+277,42,F,United States,Email,2024-01-06
+278,58,F,United States,Email,2024-11-16
+279,21,M,United States,Facebook,2024-06-09
+280,22,F,United States,Email,2024-06-04
+281,32,M,Brazil,Search,2024-08-24
+282,43,M,Germany,Organic,2024-04-10
+283,52,M,United Kingdom,Search,2024-09-09
+284,43,F,China,Search,2024-06-05
+285,40,F,France,Display,2024-04-09
+286,66,M,Australia,Organic,2024-05-24
+287,26,M,China,Display,2024-01-03
+288,47,M,France,Search,2024-04-20
+289,46,M,Germany,Organic,2024-08-03
+290,42,M,Spain,Search,2024-02-20
+291,59,F,United Kingdom,Search,2024-02-13
+292,31,M,United States,Search,2024-08-27
+293,67,F,United States,Organic,2024-06-05
+294,35,M,United Kingdom,Search,2024-02-19
+295,46,M,United Kingdom,Display,2024-09-29
+296,45,F,United States,Search,2024-10-10
+297,62,F,United Kingdom,Search,2024-01-13
+298,40,F,United Kingdom,Email,2024-03-14
+299,32,M,Spain,Search,2024-05-15
+300,19,F,United States,Facebook,2024-09-23
+301,36,F,United States,Email,2024-01-28
+302,60,F,Spain,Search,2024-10-21
+303,18,F,France,Organic,2024-04-26
+304,64,F,Australia,Organic,2024-02-15
+305,46,F,France,Email,2024-11-11
+306,25,F,France,Facebook,2024-02-01
+307,33,F,United States,Email,2024-02-17
+308,46,F,United States,Organic,2024-12-12
+309,34,F,United States,Search,2024-07-08
+310,23,F,China,Organic,2024-06-18
+311,52,M,Germany,Display,2024-09-07
+312,52,F,United States,Organic,2024-08-18
+313,24,F,United Kingdom,Organic,2024-08-11
+314,32,F,United States,Search,2024-01-09
+315,30,F,United States,Email,2024-07-20
+316,52,F,United States,Display,2024-04-11
+317,55,F,United States,Search,2024-10-21
+318,55,M,Germany,Search,2024-07-03
+319,66,F,United States,Organic,2024-02-15
+320,57,F,Spain,Search,2024-11-19
+321,34,F,China,Organic,2024-04-13
+322,23,F,United States,Search,2024-04-09
+323,49,F,United States,Search,2024-12-07
+324,65,M,Spain,Organic,2024-10-09
+325,68,M,United States,Organic,2024-11-09
+326,29,F,Germany,Organic,2024-08-29
+327,30,F,United States,Email,2024-11-28
+328,19,F,China,Organic,2024-02-12
+329,25,F,Spain,Email,2024-08-06
+330,46,M,United States,Organic,2024-04-17
+331,46,F,United States,Organic,2024-05-25
+332,37,F,Australia,Organic,2024-03-27
+333,34,M,United States,Search,2024-03-15
+334,61,F,United States,Search,2024-06-10
+335,41,F,United States,Organic,2024-12-01
+336,60,M,United States,Facebook,2024-08-19
+337,68,F,Spain,Organic,2024-05-07
+338,34,F,Spain,Search,2024-06-07
+339,28,F,United States,Organic,2024-07-12
+340,67,M,Spain,Search,2024-03-30
+341,51,F,United States,Email,2024-07-09
+342,33,F,United States,Facebook,2024-09-10
+343,50,F,China,Organic,2024-03-29
+344,44,F,Australia,Organic,2024-08-01
+345,65,M,United States,Search,2024-09-15
+346,31,F,United States,Search,2024-07-08
+347,69,M,United Kingdom,Facebook,2024-04-16
+348,66,M,Spain,Email,2024-07-21
+349,27,M,United States,Organic,2024-10-16
+350,26,F,United States,Search,2024-03-21
+351,45,M,Brazil,Search,2024-07-28
+352,20,M,United States,Search,2024-09-05
+353,33,F,United States,Search,2024-04-27
+354,40,M,United States,Search,2024-05-21
+355,68,M,United States,Display,2024-11-20
+356,69,F,United Kingdom,Organic,2024-05-12
+357,25,M,France,Search,2024-08-06
+358,64,F,China,Search,2024-02-24
+359,22,M,Brazil,Search,2024-12-03
+360,56,M,Australia,Email,2024-08-05
+361,61,F,United States,Search,2024-10-04
+362,64,M,United States,Email,2024-08-07
+363,29,F,Germany,Email,2024-05-09
+364,64,M,United States,Search,2024-05-04
+365,24,M,Brazil,Organic,2024-09-12
+366,44,F,Brazil,Display,2024-11-09
+367,42,F,United States,Search,2024-02-16
+368,34,F,United Kingdom,Search,2024-11-04
+369,19,F,United States,Display,2024-10-29
+370,58,F,United States,Facebook,2024-02-09
+371,35,F,United Kingdom,Organic,2024-02-09
+372,52,F,United States,Organic,2024-09-10
+373,39,F,Spain,Search,2024-11-03
+374,37,M,Germany,Email,2024-05-23
+375,64,M,Spain,Search,2024-08-21
+376,22,M,United States,Search,2024-12-30
+377,56,F,United States,Organic,2024-04-27
+378,56,M,United States,Display,2024-03-23
+379,37,M,United States,Facebook,2024-12-27
+380,31,F,Germany,Search,2024-04-12
+381,18,F,United States,Search,2024-06-21
+382,66,M,United States,Display,2024-06-10
+383,67,F,France,Display,2024-07-09
+384,30,F,United States,Organic,2024-04-08
+385,19,M,United States,Organic,2024-09-04
+386,24,F,United States,Search,2024-09-09
+387,21,F,China,Search,2024-03-14
+388,61,M,Spain,Search,2024-06-24
+389,64,M,United States,Search,2024-01-21
+390,25,F,Germany,Search,2024-03-21
+391,56,M,France,Facebook,2024-12-26
+392,27,M,France,Search,2024-07-03
+393,37,F,United States,Search,2024-08-15
+394,49,M,United States,Organic,2024-11-20
+395,55,F,France,Search,2024-09-17
+396,63,F,United States,Search,2024-10-16
+397,20,M,China,Organic,2024-09-16
+398,28,F,Brazil,Search,2024-07-01
+399,32,M,United States,Organic,2024-08-18
+400,34,M,Spain,Facebook,2024-04-15
+401,69,F,Germany,Search,2024-11-21
+402,58,M,Brazil,Facebook,2024-03-06
+403,34,F,United States,Facebook,2024-11-18
+404,68,M,France,Facebook,2024-11-16
+405,43,F,United Kingdom,Organic,2024-02-21
+406,44,M,Brazil,Organic,2024-09-16
+407,40,M,Spain,Organic,2024-12-27
+408,25,F,Brazil,Organic,2024-07-27
+409,66,M,United States,Search,2024-05-04
+410,18,M,United States,Display,2024-11-16
+411,27,M,United States,Organic,2024-07-06
+412,29,M,United Kingdom,Email,2024-02-14
+413,32,M,United Kingdom,Search,2024-03-31
+414,24,F,China,Search,2024-09-06
+415,18,F,United States,Organic,2024-06-15
+416,53,F,Spain,Organic,2024-03-20
+417,68,M,Germany,Search,2024-10-18
+418,24,F,United States,Search,2024-02-14
+419,33,F,Brazil,Search,2024-03-20
+420,44,F,China,Organic,2024-06-18
+421,66,M,United Kingdom,Search,2024-01-15
+422,54,F,United States,Display,2024-05-21
+423,57,M,Spain,Search,2024-11-28
+424,48,F,Australia,Search,2024-12-09
+425,39,M,Brazil,Search,2024-11-14
+426,28,F,Germany,Organic,2024-04-28
+427,62,F,Australia,Search,2024-01-24
+428,59,M,United States,Organic,2024-10-24
+429,19,M,China,Display,2024-05-16
+430,55,F,United Kingdom,Search,2024-09-30
+431,22,F,Australia,Organic,2024-02-13
+432,56,M,United States,Search,2024-08-31
+433,60,M,United States,Search,2024-08-02
+434,24,F,France,Search,2024-12-01
+435,40,F,United States,Search,2024-02-07
+436,24,M,Spain,Organic,2024-05-28
+437,47,M,United States,Organic,2024-12-27
+438,66,M,Australia,Email,2024-05-22
+439,22,M,France,Organic,2024-08-28
+440,38,F,United States,Organic,2024-02-28
+441,68,M,Spain,Search,2024-09-22
+442,33,M,United States,Search,2024-04-10
+443,24,M,China,Search,2024-07-27
+444,43,F,China,Organic,2024-11-17
+445,44,F,Spain,Display,2024-08-29
+446,52,M,United States,Search,2024-06-22
+447,34,F,United States,Organic,2024-03-10
+448,67,M,Brazil,Email,2024-05-04
+449,45,F,United Kingdom,Facebook,2024-11-05
+450,32,M,United Kingdom,Organic,2024-03-19
+451,67,M,United States,Organic,2024-08-27
+452,66,F,United States,Organic,2024-06-26
+453,43,F,France,Facebook,2024-04-27
+454,19,M,United States,Search,2024-09-18
+455,49,M,United States,Display,2024-05-12
+456,46,F,Germany,Search,2024-04-14
+457,25,M,United States,Facebook,2024-07-12
+458,50,M,Brazil,Search,2024-10-03
+459,61,F,United States,Search,2024-11-11
+460,23,F,France,Search,2024-08-17
+461,55,F,Brazil,Search,2024-08-29
+462,25,F,France,Search,2024-10-14
+463,56,F,United States,Search,2024-04-08
+464,39,F,United Kingdom,Search,2024-04-01
+465,18,M,Spain,Search,2024-06-25
+466,68,F,United States,Email,2024-08-18
+467,26,M,United States,Facebook,2024-08-23
+468,48,F,United States,Organic,2024-02-26
+469,27,F,Australia,Search,2024-10-11
+470,66,M,Brazil,Search,2024-05-12
+471,56,M,China,Facebook,2024-11-16
+472,59,F,Brazil,Search,2024-09-21
+473,40,F,United Kingdom,Search,2024-12-24
+474,42,F,United Kingdom,Display,2024-08-18
+475,50,F,United States,Display,2024-07-11
+476,58,F,China,Search,2024-03-09
+477,62,F,United States,Organic,2024-05-25
+478,18,F,France,Search,2024-11-09
+479,52,F,Spain,Email,2024-05-19
+480,23,M,United States,Search,2024-01-20
+481,32,M,China,Search,2024-03-30
+482,61,F,United States,Organic,2024-08-05
+483,31,F,Australia,Search,2024-08-17
+484,59,F,Germany,Organic,2024-12-25
+485,42,F,Germany,Search,2024-12-06
+486,30,M,United States,Facebook,2024-07-12
+487,35,M,United States,Email,2024-07-21
+488,45,M,United States,Search,2024-10-19
+489,57,M,United States,Email,2024-01-18
+490,49,M,United States,Search,2024-08-05
+491,66,M,United States,Search,2024-06-22
+492,63,F,Australia,Search,2024-10-12
+493,57,F,United States,Facebook,2024-10-19
+494,49,F,United States,Facebook,2024-08-27
+495,33,M,Spain,Facebook,2024-08-27
+496,39,F,China,Facebook,2024-09-09
+497,24,M,Spain,Display,2024-07-30
+498,37,M,China,Search,2024-03-24
+499,66,M,France,Display,2024-04-13
+500,40,F,China,Organic,2024-09-27
+501,23,F,United Kingdom,Search,2024-08-13
+502,51,F,Brazil,Organic,2024-03-27
+503,68,M,United States,Search,2024-11-16
+504,63,M,United States,Search,2024-12-23
+505,32,M,United Kingdom,Search,2024-08-16
+506,41,F,United States,Search,2024-03-24
+507,45,F,Spain,Search,2024-12-08
+508,30,F,United States,Facebook,2024-03-27
+509,31,M,United States,Organic,2024-06-06
+510,30,M,United States,Organic,2024-11-09
+511,69,F,France,Search,2024-07-09
+512,56,M,United States,Search,2024-03-29
+513,61,F,China,Search,2024-01-30
+514,60,M,France,Facebook,2024-05-11
+515,67,F,United States,Search,2024-09-02
+516,23,F,Brazil,Email,2024-09-17
+517,63,M,United States,Email,2024-03-22
+518,21,F,United States,Organic,2024-02-27
+519,42,F,China,Facebook,2024-09-13
+520,48,F,Germany,Search,2024-02-28
+521,36,F,United States,Facebook,2024-01-24
+522,25,M,United Kingdom,Email,2024-06-26
+523,27,M,United States,Email,2024-07-27
+524,60,M,United Kingdom,Organic,2024-03-29
+525,34,F,China,Facebook,2024-03-18
+526,34,F,China,Display,2024-03-27
+527,66,F,China,Search,2024-05-05
+528,25,F,United States,Email,2024-01-04
+529,65,F,Brazil,Email,2024-01-05
+530,65,M,China,Search,2024-05-15
+531,49,M,China,Display,2024-01-08
+532,26,M,United States,Search,2024-04-26
+533,26,F,United States,Organic,2024-07-31
+534,32,F,United States,Search,2024-01-12
+535,48,F,United States,Search,2024-08-13
+536,25,F,United States,Facebook,2024-08-14
+537,41,F,United States,Search,2024-07-28
+538,24,F,Brazil,Search,2024-08-16
+539,46,F,United States,Search,2024-10-22
+540,19,M,Spain,Search,2024-01-26
+541,54,F,United Kingdom,Email,2024-03-02
+542,20,M,Brazil,Facebook,2024-04-25
+543,28,F,United Kingdom,Search,2024-09-08
+544,27,M,United Kingdom,Organic,2024-11-14
+545,61,F,China,Search,2024-12-01
+546,20,F,Germany,Organic,2024-07-31
+547,40,F,United Kingdom,Search,2024-05-29
+548,48,F,United Kingdom,Search,2024-05-30
+549,44,M,China,Search,2024-01-22
+550,53,F,Brazil,Organic,2024-06-18
+551,59,M,United States,Organic,2024-07-06
+552,38,F,United Kingdom,Search,2024-03-17
+553,61,F,United Kingdom,Email,2024-10-07
+554,34,F,Germany,Email,2024-10-23
+555,69,F,United Kingdom,Search,2024-04-20
+556,44,M,United Kingdom,Email,2024-11-29
+557,56,M,Australia,Facebook,2024-02-09
+558,63,M,United Kingdom,Search,2024-11-28
+559,59,F,United States,Organic,2024-10-07
+560,62,F,United States,Search,2024-03-22
+561,45,M,United States,Email,2024-08-25
+562,20,F,United States,Search,2024-04-23
+563,43,F,United States,Organic,2024-10-18
+564,27,F,Brazil,Search,2024-02-28
+565,64,M,Brazil,Organic,2024-03-30
+566,30,M,United States,Display,2024-04-22
+567,29,M,United Kingdom,Search,2024-03-13
+568,30,M,United States,Facebook,2024-05-01
+569,51,F,Germany,Display,2024-08-07
+570,47,M,United States,Facebook,2024-08-19
+571,67,F,China,Search,2024-07-21
+572,39,M,United States,Email,2024-03-10
+573,32,F,China,Search,2024-03-14
+574,20,M,United States,Search,2024-12-01
+575,18,F,Brazil,Facebook,2024-04-01
+576,37,F,United States,Organic,2024-02-07
+577,66,F,Germany,Organic,2024-06-14
+578,45,F,United Kingdom,Search,2024-01-03
+579,64,F,Brazil,Email,2024-05-05
+580,23,M,France,Email,2024-11-08
+581,22,F,Australia,Search,2024-04-07
+582,61,M,United States,Facebook,2024-09-13
+583,23,F,United States,Search,2024-06-27
+584,20,M,United States,Search,2024-05-09
+585,39,F,United States,Organic,2024-08-29
+586,66,M,China,Display,2024-08-05
+587,53,M,Australia,Search,2024-04-26
+588,23,F,Australia,Search,2024-03-22
+589,61,M,United Kingdom,Search,2024-11-30
+590,61,F,China,Facebook,2024-03-02
+591,59,F,France,Search,2024-12-16
+592,64,M,Germany,Organic,2024-06-20
+593,30,M,United States,Display,2024-12-29
+594,68,F,United Kingdom,Search,2024-05-08
+595,34,F,Spain,Organic,2024-07-25
+596,59,M,United States,Organic,2024-08-12
+597,48,M,United States,Email,2024-05-03
+598,58,M,Australia,Search,2024-03-20
+599,50,F,Australia,Search,2024-07-08
+600,51,M,Germany,Search,2024-08-29
+601,50,F,Spain,Email,2024-04-05
+602,58,M,United States,Email,2024-10-06
+603,56,F,United States,Search,2024-08-21
+604,24,M,United Kingdom,Search,2024-03-01
+605,60,F,United Kingdom,Facebook,2024-12-08
+606,45,M,United Kingdom,Search,2024-01-17
+607,34,M,China,Search,2024-08-26
+608,44,F,United States,Organic,2024-06-09
+609,68,M,Brazil,Search,2024-08-26
+610,62,F,United States,Search,2024-10-09
+611,61,M,United States,Search,2024-09-07
+612,42,F,United States,Search,2024-08-25
+613,58,F,United States,Organic,2024-11-02
+614,38,F,France,Email,2024-09-13
+615,53,F,United States,Organic,2024-10-24
+616,51,F,United States,Search,2024-05-27
+617,30,M,Brazil,Facebook,2024-03-15
+618,31,M,United Kingdom,Search,2024-03-26
+619,21,M,United States,Email,2024-08-11
+620,25,F,United States,Search,2024-07-13
+621,40,F,United States,Email,2024-01-29
+622,42,F,China,Search,2024-03-15
+623,26,M,United States,Search,2024-12-19
+624,39,M,United States,Search,2024-09-22
+625,49,F,United States,Search,2024-10-02
+626,30,M,China,Search,2024-03-12
+627,35,F,United States,Email,2024-01-24
+628,37,F,France,Facebook,2024-04-16
+629,44,F,United States,Search,2024-11-08
+630,37,F,China,Facebook,2024-07-03
+631,56,M,United States,Email,2024-10-13
+632,35,M,United States,Facebook,2024-06-26
+633,40,F,United States,Organic,2024-06-27
+634,37,M,Spain,Organic,2024-08-07
+635,27,M,France,Organic,2024-12-16
+636,53,M,United States,Organic,2024-06-08
+637,30,M,United States,Facebook,2024-08-05
+638,33,F,Germany,Search,2024-12-01
+639,59,M,United Kingdom,Search,2024-05-15
+640,67,F,United States,Search,2024-11-02
+641,52,M,United States,Display,2024-07-14
+642,65,F,China,Search,2024-11-16
+643,62,M,Brazil,Organic,2024-06-19
+644,43,F,China,Facebook,2024-08-17
+645,58,F,Australia,Display,2024-04-27
+646,35,M,United Kingdom,Search,2024-08-19
+647,41,M,United States,Email,2024-04-29
+648,45,F,United Kingdom,Facebook,2024-08-10
+649,67,M,United States,Search,2024-10-14
+650,62,M,United States,Email,2024-06-07
+651,43,F,United States,Search,2024-06-05
+652,51,M,United States,Organic,2024-04-27
+653,28,F,Brazil,Organic,2024-09-23
+654,59,M,United States,Search,2024-08-04
+655,46,F,United States,Search,2024-07-07
+656,45,F,China,Search,2024-01-10
+657,57,M,China,Search,2024-02-10
+658,50,M,Spain,Organic,2024-01-03
+659,21,M,Spain,Search,2024-11-06
+660,32,M,Brazil,Search,2024-11-06
+661,27,M,United States,Organic,2024-01-25
+662,56,M,United Kingdom,Organic,2024-01-17
+663,19,M,China,Organic,2024-10-12
+664,28,F,United States,Display,2024-07-10
+665,49,F,United States,Search,2024-04-22
+666,54,F,United States,Facebook,2024-08-12
+667,44,M,United Kingdom,Search,2024-03-27
+668,62,F,United States,Email,2024-03-13
+669,65,F,United States,Display,2024-05-14
+670,24,M,Spain,Facebook,2024-11-22
+671,67,F,Germany,Organic,2024-10-07
+672,49,F,United States,Organic,2024-03-10
+673,51,M,Germany,Search,2024-07-24
+674,22,M,United States,Organic,2024-11-18
+675,50,F,Germany,Email,2024-12-13
+676,55,F,Australia,Display,2024-10-05
+677,48,F,United States,Search,2024-02-17
+678,22,M,Brazil,Search,2024-03-28
+679,45,M,Australia,Organic,2024-03-20
+680,66,F,Germany,Search,2024-02-25
+681,55,M,Australia,Search,2024-03-04
+682,25,F,United Kingdom,Search,2024-04-25
+683,67,F,United States,Email,2024-07-21
+684,67,M,France,Search,2024-05-25
+685,26,F,China,Search,2024-06-02
+686,59,F,China,Search,2024-03-30
+687,39,F,United States,Facebook,2024-02-25
+688,48,M,China,Organic,2024-12-30
+689,41,M,United States,Search,2024-08-06
+690,58,M,Brazil,Search,2024-03-24
+691,69,F,United States,Organic,2024-10-22
+692,59,F,Brazil,Search,2024-10-30
+693,66,M,France,Organic,2024-12-18
+694,67,F,United Kingdom,Search,2024-02-28
+695,22,M,United Kingdom,Display,2024-08-21
+696,31,M,United States,Search,2024-12-23
+697,55,F,Australia,Organic,2024-10-21
+698,48,M,Brazil,Search,2024-03-23
+699,20,F,United States,Display,2024-11-21
+700,22,F,United States,Display,2024-06-02
+701,45,M,United States,Email,2024-06-27
+702,50,F,United Kingdom,Search,2024-07-22
+703,26,M,Germany,Search,2024-10-08
+704,26,M,Brazil,Email,2024-02-13
+705,24,M,United States,Email,2024-07-15
+706,47,M,France,Search,2024-10-25
+707,18,F,United States,Search,2024-07-19
+708,47,F,France,Search,2024-04-10
+709,42,M,United States,Facebook,2024-01-21
+710,42,M,China,Organic,2024-07-19
+711,53,F,Germany,Organic,2024-09-13
+712,45,F,United States,Organic,2024-07-19
+713,55,F,Brazil,Search,2024-12-23
+714,57,F,Australia,Search,2024-08-07
+715,65,M,United States,Search,2024-07-04
+716,59,F,United States,Email,2024-01-21
+717,44,M,China,Search,2024-07-22
+718,43,M,United States,Search,2024-03-02
+719,30,M,United States,Search,2024-09-21
+720,49,F,United Kingdom,Search,2024-02-28
+721,25,F,Brazil,Organic,2024-11-26
+722,66,M,United States,Search,2024-04-20
+723,61,M,United States,Search,2024-06-07
+724,24,F,France,Email,2024-02-22
+725,58,M,United Kingdom,Search,2024-03-17
+726,24,F,France,Search,2024-12-02
+727,55,M,United States,Search,2024-04-13
+728,22,F,Australia,Email,2024-07-06
+729,43,F,China,Search,2024-12-24
+730,52,F,United States,Email,2024-08-15
+731,55,F,France,Display,2024-01-16
+732,39,F,United Kingdom,Organic,2024-05-10
+733,65,F,United States,Search,2024-05-21
+734,58,F,United States,Email,2024-04-10
+735,28,M,China,Search,2024-03-29
+736,52,F,United States,Search,2024-07-02
+737,55,M,United States,Organic,2024-05-17
+738,35,M,United States,Search,2024-04-17
+739,56,F,United States,Search,2024-05-30
+740,64,F,United States,Search,2024-05-05
+741,60,M,United Kingdom,Search,2024-03-24
+742,57,M,United States,Search,2024-06-14
+743,50,F,United States,Organic,2024-12-09
+744,32,M,China,Display,2024-07-03
+745,59,F,United States,Search,2024-08-06
+746,36,F,China,Organic,2024-12-25
+747,45,M,United States,Search,2024-08-11
+748,34,F,United States,Search,2024-03-22
+749,34,M,United States,Search,2024-05-25
+750,26,F,United Kingdom,Search,2024-06-27
+751,67,M,United States,Search,2024-06-22
+752,25,F,Spain,Search,2024-02-24
+753,22,F,United States,Search,2024-02-08
+754,66,F,United Kingdom,Organic,2024-05-07
+755,46,F,China,Search,2024-11-29
+756,40,M,United States,Search,2024-09-18
+757,56,F,United Kingdom,Search,2024-11-03
+758,37,F,United States,Organic,2024-03-04
+759,24,F,United States,Search,2024-05-31
+760,55,F,United States,Organic,2024-07-31
+761,27,M,Spain,Search,2024-06-07
+762,46,F,Germany,Search,2024-06-01
+763,67,M,United States,Display,2024-05-11
+764,66,F,China,Search,2024-01-19
+765,36,M,Brazil,Search,2024-11-08
+766,58,F,United States,Search,2024-12-06
+767,49,F,Spain,Display,2024-01-30
+768,42,M,China,Organic,2024-05-30
+769,25,M,Germany,Organic,2024-07-08
+770,37,M,Australia,Display,2024-10-13
+771,51,F,United States,Search,2024-12-26
+772,69,F,United States,Display,2024-05-31
+773,18,M,United Kingdom,Search,2024-09-30
+774,55,F,United States,Organic,2024-12-08
+775,62,M,United States,Search,2024-10-30
+776,67,M,Australia,Search,2024-04-16
+777,40,M,United States,Display,2024-10-25
+778,24,M,United Kingdom,Search,2024-05-30
+779,32,M,France,Display,2024-01-07
+780,62,F,United States,Search,2024-10-03
+781,63,F,United Kingdom,Organic,2024-10-31
+782,51,M,Australia,Display,2024-05-05
+783,24,F,United Kingdom,Search,2024-06-13
+784,24,F,United States,Display,2024-05-12
+785,42,F,United States,Organic,2024-02-12
+786,48,M,Germany,Email,2024-12-29
+787,19,M,United States,Search,2024-01-09
+788,53,M,United Kingdom,Organic,2024-07-21
+789,46,F,United States,Organic,2024-01-06
+790,18,F,United States,Search,2024-09-08
+791,22,F,Germany,Search,2024-11-24
+792,41,F,United Kingdom,Search,2024-08-22
+793,55,M,Australia,Facebook,2024-08-09
+794,60,M,United States,Search,2024-10-29
+795,40,F,United Kingdom,Email,2024-12-21
+796,33,F,France,Display,2024-11-10
+797,68,F,United States,Search,2024-03-25
+798,41,M,United States,Search,2024-07-24
+799,34,M,France,Organic,2024-10-25
+800,41,F,United States,Search,2024-04-17
+801,18,M,United Kingdom,Organic,2024-09-03
+802,33,F,Australia,Organic,2024-01-09
+803,44,F,United States,Organic,2024-11-16
+804,65,M,United States,Search,2024-08-12
+805,56,F,United States,Organic,2024-09-28
+806,58,F,United States,Organic,2024-10-28
+807,46,M,United States,Search,2024-03-20
+808,23,F,China,Organic,2024-06-13
+809,38,M,United States,Facebook,2024-11-09
+810,69,F,China,Organic,2024-03-01
+811,20,F,United States,Search,2024-10-27
+812,63,F,United States,Search,2024-04-15
+813,53,F,United States,Search,2024-07-29
+814,32,F,Brazil,Search,2024-07-05
+815,58,F,United Kingdom,Search,2024-09-07
+816,61,M,United States,Display,2024-11-01
+817,20,F,France,Search,2024-05-07
+818,23,F,China,Email,2024-03-03
+819,52,F,United States,Search,2024-06-03
+820,69,F,Germany,Search,2024-08-11
+821,19,F,United States,Search,2024-09-30
+822,52,M,United States,Search,2024-10-01
+823,25,F,United Kingdom,Email,2024-05-04
+824,51,M,United States,Display,2024-12-07
+825,50,M,United States,Facebook,2024-01-31
+826,22,F,Brazil,Search,2024-02-12
+827,53,F,United States,Email,2024-01-10
+828,64,F,Spain,Search,2024-12-04
+829,62,M,Germany,Facebook,2024-03-06
+830,19,F,China,Organic,2024-08-07
+831,30,M,Brazil,Search,2024-10-23
+832,30,M,Brazil,Search,2024-10-06
+833,41,M,Australia,Search,2024-12-12
+834,25,F,United States,Search,2024-01-20
+835,62,M,United States,Facebook,2024-05-28
+836,58,F,United Kingdom,Email,2024-07-03
+837,60,F,United Kingdom,Display,2024-09-11
+838,28,F,United States,Search,2024-08-15
+839,18,M,China,Organic,2024-07-23
+840,65,M,United States,Search,2024-04-21
+841,33,M,Germany,Organic,2024-02-08
+842,52,F,United States,Search,2024-06-06
+843,65,M,United States,Search,2024-04-04
+844,19,F,United States,Organic,2024-07-21
+845,18,F,United States,Search,2024-10-17
+846,18,M,United States,Search,2024-07-20
+847,26,F,United States,Organic,2024-07-31
+848,20,F,United States,Search,2024-01-16
+849,60,M,United States,Display,2024-08-23
+850,49,F,United States,Organic,2024-06-09

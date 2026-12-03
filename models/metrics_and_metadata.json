@@ -1,0 +1,1365 @@
+{
+  "split_info": {
+    "total_rows": 10513,
+    "train_rows": 7359,
+    "val_rows": 1577,
+    "test_rows": 1577,
+    "train_date_range": [
+      "2024-01-07",
+      "2025-04-27"
+    ],
+    "val_date_range": [
+      "2025-04-27",
+      "2025-07-21"
+    ],
+    "test_date_range": [
+      "2025-07-21",
+      "2026-02-14"
+    ]
+  },
+  "best_model_name": "XGBoost",
+  "primary_shap_model": "XGBoost",
+  "models": {
+    "Logistic Regression": {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.7711,
+      "precision": 0.6436,
+      "recall": 0.7175,
+      "f1_score": 0.6785,
+      "roc_auc": 0.8283,
+      "pr_auc": 0.7309,
+      "brier_score": 0.1611,
+      "confusion_matrix": [
+        [
+          835,
+          211
+        ],
+        [
+          150,
+          381
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "model_name": "Decision Tree",
+      "accuracy": 0.7514,
+      "precision": 0.6213,
+      "recall": 0.6704,
+      "f1_score": 0.6449,
+      "roc_auc": 0.8091,
+      "pr_auc": 0.685,
+      "brier_score": 0.1698,
+      "confusion_matrix": [
+        [
+          829,
+          217
+        ],
+        [
+          175,
+          356
+        ]
+      ]
+    },
+    "Random Forest": {
+      "model_name": "Random Forest",
+      "accuracy": 0.7743,
+      "precision": 0.6414,
+      "recall": 0.7476,
+      "f1_score": 0.6904,
+      "roc_auc": 0.8267,
+      "pr_auc": 0.7218,
+      "brier_score": 0.1607,
+      "confusion_matrix": [
+        [
+          824,
+          222
+        ],
+        [
+          134,
+          397
+        ]
+      ]
+    },
+    "XGBoost": {
+      "model_name": "XGBoost",
+      "accuracy": 0.7666,
+      "precision": 0.6338,
+      "recall": 0.7269,
+      "f1_score": 0.6772,
+      "roc_auc": 0.831,
+      "pr_auc": 0.7184,
+      "brier_score": 0.1585,
+      "confusion_matrix": [
+        [
+          823,
+          223
+        ],
+        [
+          145,
+          386
+        ]
+      ]
+    }
+  },
+  "shap_global_ranking": [
+    {
+      "feature": "historical_return_rate",
+      "mean_abs_shap": 0.7518059611320496
+    },
+    {
+      "feature": "retail_price",
+      "mean_abs_shap": 0.27098485827445984
+    },
+    {
+      "feature": "sale_price",
+      "mean_abs_shap": 0.2654290199279785
+    },
+    {
+      "feature": "num_of_item",
+      "mean_abs_shap": 0.22157832980155945
+    },
+    {
+      "feature": "cost",
+      "mean_abs_shap": 0.14914149045944214
+    },
+    {
+      "feature": "previous_returns",
+      "mean_abs_shap": 0.14353948831558228
+    },
+    {
+      "feature": "category_return_rate",
+      "mean_abs_shap": 0.13328754901885986
+    },
+    {
+      "feature": "average_purchase_price",
+      "mean_abs_shap": 0.10862569510936737
+    },
+    {
+      "feature": "previous_purchases",
+      "mean_abs_shap": 0.08427734673023224
+    },
+    {
+      "feature": "customer_tenure",
+      "mean_abs_shap": 0.07270028442144394
+    },
+    {
+      "feature": "age",
+      "mean_abs_shap": 0.06489798426628113
+    },
+    {
+      "feature": "purchase_frequency",
+      "mean_abs_shap": 0.058107148855924606
+    },
+    {
+      "feature": "brand_return_rate",
+      "mean_abs_shap": 0.047583773732185364
+    },
+    {
+      "feature": "department_Women",
+      "mean_abs_shap": 0.04590661823749542
+    },
+    {
+      "feature": "purchase_day_of_week",
+      "mean_abs_shap": 0.04215447977185249
+    },
+    {
+      "feature": "price_margin_ratio",
+      "mean_abs_shap": 0.040049076080322266
+    },
+    {
+      "feature": "purchase_hour",
+      "mean_abs_shap": 0.034768328070640564
+    },
+    {
+      "feature": "price_difference",
+      "mean_abs_shap": 0.030700910836458206
+    },
+    {
+      "feature": "traffic_source_Facebook",
+      "mean_abs_shap": 0.030612288042902946
+    },
+    {
+      "feature": "brand_7 For All Mankind",
+      "mean_abs_shap": 0.028483707457780838
+    }
+  ],
+  "feature_names_out": [
+    "sale_price",
+    "retail_price",
+    "cost",
+    "price_difference",
+    "price_margin_ratio",
+    "age",
+    "num_of_item",
+    "customer_tenure",
+    "purchase_month",
+    "purchase_day_of_week",
+    "purchase_hour",
+    "weekend_purchase",
+    "previous_purchases",
+    "previous_returns",
+    "historical_return_rate",
+    "average_purchase_price",
+    "purchase_frequency",
+    "category_return_rate",
+    "brand_return_rate",
+    "category_Accessories",
+    "category_Active",
+    "category_Dresses",
+    "category_Fashion Hoodies & Sweatshirts",
+    "category_Intimates",
+    "category_Jeans",
+    "category_Outerwear & Coats",
+    "category_Plus",
+    "category_Shorts",
+    "category_Sleep & Lounge",
+    "category_Socks & Hosiery",
+    "category_Suits & Sport Coats",
+    "category_Sweaters",
+    "category_Swim",
+    "category_Tops & Tees",
+    "department_Men",
+    "department_Underwear",
+    "department_Women",
+    "brand_7 For All Mankind",
+    "brand_Allegra K",
+    "brand_Calvin Klein",
+    "brand_Carhartt",
+    "brand_Columbia",
+    "brand_Diesel",
+    "brand_Guess",
+    "brand_Hanes",
+    "brand_Levi's",
+    "brand_Michael Kors",
+    "brand_Nike",
+    "brand_Ray-Ban",
+    "brand_Speedo",
+    "brand_Tommy Hilfiger",
+    "brand_Volcom",
+    "gender_F",
+    "gender_M",
+    "country_Australia",
+    "country_Brazil",
+    "country_China",
+    "country_France",
+    "country_Germany",
+    "country_Spain",
+    "country_United Kingdom",
+    "country_United States",
+    "traffic_source_Display",
+    "traffic_source_Email",
+    "traffic_source_Facebook",
+    "traffic_source_Organic",
+    "traffic_source_Search"
+  ],
+  "category_lookup": {
+    "Accessories": {
+      "category_return_rate": 0.2222222222222222,
+      "department": "Women",
+      "typical_price": 25.35,
+      "typical_cost_ratio": 0.48
+    },
+    "Active": {
+      "category_return_rate": 0.2710413694721826,
+      "department": "Men",
+      "typical_price": 57.95,
+      "typical_cost_ratio": 0.48
+    },
+    "Dresses": {
+      "category_return_rate": 0.5193687230989957,
+      "department": "Women",
+      "typical_price": 92.99,
+      "typical_cost_ratio": 0.48
+    },
+    "Fashion Hoodies & Sweatshirts": {
+      "category_return_rate": 0.2520064205457464,
+      "department": "Men",
+      "typical_price": 55.55,
+      "typical_cost_ratio": 0.48
+    },
+    "Intimates": {
+      "category_return_rate": 0.30786773090079816,
+      "department": "Women",
+      "typical_price": 47.52,
+      "typical_cost_ratio": 0.48
+    },
+    "Jeans": {
+      "category_return_rate": 0.459915611814346,
+      "department": "Men",
+      "typical_price": 108.53,
+      "typical_cost_ratio": 0.48
+    },
+    "Outerwear & Coats": {
+      "category_return_rate": 0.6094986807387863,
+      "department": "Women",
+      "typical_price": 151.375,
+      "typical_cost_ratio": 0.48
+    },
+    "Plus": {
+      "category_return_rate": 0.4118421052631579,
+      "department": "Women",
+      "typical_price": 72.09,
+      "typical_cost_ratio": 0.48
+    },
+    "Shorts": {
+      "category_return_rate": 0.2288021534320323,
+      "department": "Men",
+      "typical_price": 35.87,
+      "typical_cost_ratio": 0.48
+    },
+    "Sleep & Lounge": {
+      "category_return_rate": 0.21733505821474774,
+      "department": "Women",
+      "typical_price": 42.34,
+      "typical_cost_ratio": 0.48
+    },
+    "Socks & Hosiery": {
+      "category_return_rate": 0.14442413162705667,
+      "department": "Underwear",
+      "typical_price": 18.21,
+      "typical_cost_ratio": 0.48
+    },
+    "Suits & Sport Coats": {
+      "category_return_rate": 0.6258992805755396,
+      "department": "Men",
+      "typical_price": 180.25,
+      "typical_cost_ratio": 0.48
+    },
+    "Sweaters": {
+      "category_return_rate": 0.3100263852242744,
+      "department": "Women",
+      "typical_price": 53.58,
+      "typical_cost_ratio": 0.48
+    },
+    "Swim": {
+      "category_return_rate": 0.4329896907216495,
+      "department": "Women",
+      "typical_price": 81.6,
+      "typical_cost_ratio": 0.48
+    },
+    "Tops & Tees": {
+      "category_return_rate": 0.22966507177033493,
+      "department": "Women",
+      "typical_price": 42.53,
+      "typical_cost_ratio": 0.48
+    }
+  },
+  "brand_lookup": {
+    "7 For All Mankind": {
+      "brand_return_rate": 0.4020501138952164
+    },
+    "Allegra K": {
+      "brand_return_rate": 0.36560509554140125
+    },
+    "Calvin Klein": {
+      "brand_return_rate": 0.3745498199279712
+    },
+    "Carhartt": {
+      "brand_return_rate": 0.3573529411764706
+    },
+    "Columbia": {
+      "brand_return_rate": 0.23333333333333334
+    },
+    "Diesel": {
+      "brand_return_rate": 0.41431670281995664
+    },
+    "Guess": {
+      "brand_return_rate": 0.42785445420326224
+    },
+    "Hanes": {
+      "brand_return_rate": 0.3504273504273504
+    },
+    "Levi's": {
+      "brand_return_rate": 0.32516339869281047
+    },
+    "Michael Kors": {
+      "brand_return_rate": 0.390625
+    },
+    "Nike": {
+      "brand_return_rate": 0.33264675592173015
+    },
+    "Ray-Ban": {
+      "brand_return_rate": 0.3384879725085911
+    },
+    "Speedo": {
+      "brand_return_rate": 0.36675461741424803
+    },
+    "Tommy Hilfiger": {
+      "brand_return_rate": 0.3788300835654596
+    },
+    "Volcom": {
+      "brand_return_rate": 0.31483870967741934
+    }
+  },
+  "countries": [
+    "Australia",
+    "Brazil",
+    "China",
+    "France",
+    "Germany",
+    "Spain",
+    "United Kingdom",
+    "United States"
+  ],
+  "traffic_sources": [
+    "Display",
+    "Email",
+    "Facebook",
+    "Organic",
+    "Search"
+  ],
+  "sample_high_risk_transactions": [
+    {
+      "item_id": 11002,
+      "order_id": 6262,
+      "user_id": 97,
+      "product_id": 100,
+      "purchase_date": "2025-07-31 15:37:00",
+      "sale_price": 155.25,
+      "category": "Dresses",
+      "department": "Women",
+      "brand": "Carhartt",
+      "retail_price": 163.42,
+      "cost": 87.61,
+      "age": 30,
+      "gender": "F",
+      "country": "Germany",
+      "traffic_source": "Search",
+      "account_created_at": "2024-12-01",
+      "num_of_item": 4,
+      "returned": 1,
+      "customer_tenure": 242,
+      "purchase_month": 7,
+      "purchase_day_of_week": 3,
+      "purchase_hour": 15,
+      "weekend_purchase": 0,
+      "price_difference": -8.17,
+      "price_margin_ratio": 0.4357,
+      "previous_purchases": 29,
+      "previous_returns": 26,
+      "historical_return_rate": 0.8966,
+      "average_purchase_price": 82.95,
+      "purchase_frequency": 3.595,
+      "category_return_rate": 0.5219,
+      "brand_return_rate": 0.3552,
+      "predicted_prob": 0.9588621258735657
+    },
+    {
+      "item_id": 8659,
+      "order_id": 4923,
+      "user_id": 157,
+      "product_id": 164,
+      "purchase_date": "2025-08-13 23:01:00",
+      "sale_price": 103.95,
+      "category": "Outerwear & Coats",
+      "department": "Women",
+      "brand": "Carhartt",
+      "retail_price": 103.95,
+      "cost": 40.58,
+      "age": 24,
+      "gender": "F",
+      "country": "China",
+      "traffic_source": "Search",
+      "account_created_at": "2024-07-20",
+      "num_of_item": 1,
+      "returned": 1,
+      "customer_tenure": 389,
+      "purchase_month": 8,
+      "purchase_day_of_week": 2,
+      "purchase_hour": 23,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.6096,
+      "previous_purchases": 19,
+      "previous_returns": 17,
+      "historical_return_rate": 0.8947,
+      "average_purchase_price": 74.55,
+      "purchase_frequency": 1.4653,
+      "category_return_rate": 0.5922,
+      "brand_return_rate": 0.3532,
+      "predicted_prob": 0.9573458433151245
+    },
+    {
+      "item_id": 9852,
+      "order_id": 5612,
+      "user_id": 805,
+      "product_id": 227,
+      "purchase_date": "2025-07-30 05:40:00",
+      "sale_price": 216.52,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Levi's",
+      "retail_price": 216.52,
+      "cost": 108.31,
+      "age": 56,
+      "gender": "F",
+      "country": "United States",
+      "traffic_source": "Organic",
+      "account_created_at": "2024-09-28",
+      "num_of_item": 3,
+      "returned": 1,
+      "customer_tenure": 305,
+      "purchase_month": 7,
+      "purchase_day_of_week": 2,
+      "purchase_hour": 5,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.4998,
+      "previous_purchases": 12,
+      "previous_returns": 10,
+      "historical_return_rate": 0.8333,
+      "average_purchase_price": 52.58,
+      "purchase_frequency": 1.1803,
+      "category_return_rate": 0.622,
+      "brand_return_rate": 0.3345,
+      "predicted_prob": 0.947335422039032
+    },
+    {
+      "item_id": 11003,
+      "order_id": 6262,
+      "user_id": 97,
+      "product_id": 29,
+      "purchase_date": "2025-07-31 15:37:00",
+      "sale_price": 113.11,
+      "category": "Jeans",
+      "department": "Men",
+      "brand": "Ray-Ban",
+      "retail_price": 113.11,
+      "cost": 62.44,
+      "age": 30,
+      "gender": "F",
+      "country": "Germany",
+      "traffic_source": "Search",
+      "account_created_at": "2024-12-01",
+      "num_of_item": 4,
+      "returned": 1,
+      "customer_tenure": 242,
+      "purchase_month": 7,
+      "purchase_day_of_week": 3,
+      "purchase_hour": 15,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.448,
+      "previous_purchases": 30,
+      "previous_returns": 27,
+      "historical_return_rate": 0.9,
+      "average_purchase_price": 85.36,
+      "purchase_frequency": 3.719,
+      "category_return_rate": 0.4479,
+      "brand_return_rate": 0.3301,
+      "predicted_prob": 0.9347387552261353
+    },
+    {
+      "item_id": 5934,
+      "order_id": 3376,
+      "user_id": 29,
+      "product_id": 96,
+      "purchase_date": "2025-08-08 19:21:00",
+      "sale_price": 179.55,
+      "category": "Dresses",
+      "department": "Women",
+      "brand": "Nike",
+      "retail_price": 179.55,
+      "cost": 72.47,
+      "age": 46,
+      "gender": "F",
+      "country": "United States",
+      "traffic_source": "Email",
+      "account_created_at": "2024-11-06",
+      "num_of_item": 2,
+      "returned": 1,
+      "customer_tenure": 275,
+      "purchase_month": 8,
+      "purchase_day_of_week": 4,
+      "purchase_hour": 19,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.5964,
+      "previous_purchases": 3,
+      "previous_returns": 2,
+      "historical_return_rate": 0.6667,
+      "average_purchase_price": 42.16,
+      "purchase_frequency": 0.3273,
+      "category_return_rate": 0.5225,
+      "brand_return_rate": 0.3344,
+      "predicted_prob": 0.9309502243995667
+    },
+    {
+      "item_id": 2820,
+      "order_id": 1578,
+      "user_id": 326,
+      "product_id": 119,
+      "purchase_date": "2025-08-06 04:06:00",
+      "sale_price": 267.05,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Nike",
+      "retail_price": 267.05,
+      "cost": 131.6,
+      "age": 29,
+      "gender": "F",
+      "country": "Germany",
+      "traffic_source": "Organic",
+      "account_created_at": "2024-08-29",
+      "num_of_item": 3,
+      "returned": 1,
+      "customer_tenure": 342,
+      "purchase_month": 8,
+      "purchase_day_of_week": 2,
+      "purchase_hour": 4,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.5072,
+      "previous_purchases": 6,
+      "previous_returns": 6,
+      "historical_return_rate": 1.0,
+      "average_purchase_price": 85.58,
+      "purchase_frequency": 0.5263,
+      "category_return_rate": 0.6193,
+      "brand_return_rate": 0.3333,
+      "predicted_prob": 0.9295796155929565
+    },
+    {
+      "item_id": 11472,
+      "order_id": 6530,
+      "user_id": 630,
+      "product_id": 339,
+      "purchase_date": "2025-08-06 08:02:00",
+      "sale_price": 112.81,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Speedo",
+      "retail_price": 125.34,
+      "cost": 52.06,
+      "age": 37,
+      "gender": "F",
+      "country": "China",
+      "traffic_source": "Facebook",
+      "account_created_at": "2024-07-03",
+      "num_of_item": 3,
+      "returned": 1,
+      "customer_tenure": 399,
+      "purchase_month": 8,
+      "purchase_day_of_week": 2,
+      "purchase_hour": 8,
+      "weekend_purchase": 0,
+      "price_difference": -12.53,
+      "price_margin_ratio": 0.5385,
+      "previous_purchases": 4,
+      "previous_returns": 4,
+      "historical_return_rate": 1.0,
+      "average_purchase_price": 53.07,
+      "purchase_frequency": 0.3008,
+      "category_return_rate": 0.6204,
+      "brand_return_rate": 0.3626,
+      "predicted_prob": 0.929157555103302
+    },
+    {
+      "item_id": 414,
+      "order_id": 235,
+      "user_id": 523,
+      "product_id": 81,
+      "purchase_date": "2025-08-09 14:10:00",
+      "sale_price": 127.1,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Tommy Hilfiger",
+      "retail_price": 127.1,
+      "cost": 71.77,
+      "age": 27,
+      "gender": "M",
+      "country": "United States",
+      "traffic_source": "Email",
+      "account_created_at": "2024-07-27",
+      "num_of_item": 2,
+      "returned": 0,
+      "customer_tenure": 378,
+      "purchase_month": 8,
+      "purchase_day_of_week": 5,
+      "purchase_hour": 14,
+      "weekend_purchase": 1,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.4353,
+      "previous_purchases": 15,
+      "previous_returns": 11,
+      "historical_return_rate": 0.7333,
+      "average_purchase_price": 83.62,
+      "purchase_frequency": 1.1905,
+      "category_return_rate": 0.6205,
+      "brand_return_rate": 0.3608,
+      "predicted_prob": 0.9289161562919617
+    },
+    {
+      "item_id": 896,
+      "order_id": 496,
+      "user_id": 736,
+      "product_id": 247,
+      "purchase_date": "2025-08-12 03:09:00",
+      "sale_price": 212.06,
+      "category": "Outerwear & Coats",
+      "department": "Women",
+      "brand": "Calvin Klein",
+      "retail_price": 212.06,
+      "cost": 130.41,
+      "age": 52,
+      "gender": "F",
+      "country": "United States",
+      "traffic_source": "Search",
+      "account_created_at": "2024-07-02",
+      "num_of_item": 3,
+      "returned": 1,
+      "customer_tenure": 406,
+      "purchase_month": 8,
+      "purchase_day_of_week": 1,
+      "purchase_hour": 3,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.385,
+      "previous_purchases": 5,
+      "previous_returns": 4,
+      "historical_return_rate": 0.8,
+      "average_purchase_price": 82.68,
+      "purchase_frequency": 0.3695,
+      "category_return_rate": 0.5916,
+      "brand_return_rate": 0.37,
+      "predicted_prob": 0.9278014302253723
+    },
+    {
+      "item_id": 8301,
+      "order_id": 4715,
+      "user_id": 545,
+      "product_id": 36,
+      "purchase_date": "2025-07-22 18:29:00",
+      "sale_price": 168.61,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "7 For All Mankind",
+      "retail_price": 168.61,
+      "cost": 87.32,
+      "age": 61,
+      "gender": "F",
+      "country": "China",
+      "traffic_source": "Search",
+      "account_created_at": "2024-12-01",
+      "num_of_item": 3,
+      "returned": 1,
+      "customer_tenure": 233,
+      "purchase_month": 7,
+      "purchase_day_of_week": 1,
+      "purchase_hour": 18,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.4821,
+      "previous_purchases": 1,
+      "previous_returns": 1,
+      "historical_return_rate": 1.0,
+      "average_purchase_price": 85.02,
+      "purchase_frequency": 0.1288,
+      "category_return_rate": 0.6205,
+      "brand_return_rate": 0.4072,
+      "predicted_prob": 0.9275314211845398
+    },
+    {
+      "item_id": 4020,
+      "order_id": 2291,
+      "user_id": 490,
+      "product_id": 184,
+      "purchase_date": "2025-07-28 22:20:00",
+      "sale_price": 263.55,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Allegra K",
+      "retail_price": 251.0,
+      "cost": 97.04,
+      "age": 49,
+      "gender": "M",
+      "country": "United States",
+      "traffic_source": "Search",
+      "account_created_at": "2024-08-05",
+      "num_of_item": 4,
+      "returned": 1,
+      "customer_tenure": 357,
+      "purchase_month": 7,
+      "purchase_day_of_week": 0,
+      "purchase_hour": 22,
+      "weekend_purchase": 0,
+      "price_difference": 12.55,
+      "price_margin_ratio": 0.6318,
+      "previous_purchases": 10,
+      "previous_returns": 6,
+      "historical_return_rate": 0.6,
+      "average_purchase_price": 98.93,
+      "purchase_frequency": 0.8403,
+      "category_return_rate": 0.6215,
+      "brand_return_rate": 0.3725,
+      "predicted_prob": 0.9268602728843689
+    },
+    {
+      "item_id": 4975,
+      "order_id": 2824,
+      "user_id": 430,
+      "product_id": 269,
+      "purchase_date": "2025-08-04 19:44:00",
+      "sale_price": 166.27,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Nike",
+      "retail_price": 166.27,
+      "cost": 76.45,
+      "age": 55,
+      "gender": "F",
+      "country": "United Kingdom",
+      "traffic_source": "Search",
+      "account_created_at": "2024-09-30",
+      "num_of_item": 4,
+      "returned": 1,
+      "customer_tenure": 308,
+      "purchase_month": 8,
+      "purchase_day_of_week": 0,
+      "purchase_hour": 19,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.5402,
+      "previous_purchases": 21,
+      "previous_returns": 12,
+      "historical_return_rate": 0.5714,
+      "average_purchase_price": 66.99,
+      "purchase_frequency": 2.0455,
+      "category_return_rate": 0.6188,
+      "brand_return_rate": 0.3333,
+      "predicted_prob": 0.9221895933151245
+    },
+    {
+      "item_id": 378,
+      "order_id": 214,
+      "user_id": 756,
+      "product_id": 142,
+      "purchase_date": "2025-08-16 17:49:00",
+      "sale_price": 91.62,
+      "category": "Sweaters",
+      "department": "Women",
+      "brand": "7 For All Mankind",
+      "retail_price": 91.62,
+      "cost": 46.11,
+      "age": 40,
+      "gender": "M",
+      "country": "United States",
+      "traffic_source": "Search",
+      "account_created_at": "2024-09-18",
+      "num_of_item": 1,
+      "returned": 0,
+      "customer_tenure": 332,
+      "purchase_month": 8,
+      "purchase_day_of_week": 5,
+      "purchase_hour": 17,
+      "weekend_purchase": 1,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.4967,
+      "previous_purchases": 11,
+      "previous_returns": 10,
+      "historical_return_rate": 0.9091,
+      "average_purchase_price": 72.4,
+      "purchase_frequency": 0.994,
+      "category_return_rate": 0.3086,
+      "brand_return_rate": 0.4042,
+      "predicted_prob": 0.921789824962616
+    },
+    {
+      "item_id": 9361,
+      "order_id": 5335,
+      "user_id": 349,
+      "product_id": 269,
+      "purchase_date": "2025-08-07 04:04:00",
+      "sale_price": 166.27,
+      "category": "Suits & Sport Coats",
+      "department": "Men",
+      "brand": "Nike",
+      "retail_price": 166.27,
+      "cost": 76.45,
+      "age": 27,
+      "gender": "M",
+      "country": "United States",
+      "traffic_source": "Organic",
+      "account_created_at": "2024-10-16",
+      "num_of_item": 3,
+      "returned": 1,
+      "customer_tenure": 295,
+      "purchase_month": 8,
+      "purchase_day_of_week": 3,
+      "purchase_hour": 4,
+      "weekend_purchase": 0,
+      "price_difference": 0.0,
+      "price_margin_ratio": 0.5402,
+      "previous_purchases": 4,
+      "previous_returns": 3,
+      "historical_return_rate": 0.75,
+      "average_purchase_price": 74.64,
+      "purchase_frequency": 0.4068,
+      "category_return_rate": 0.6209,
+      "brand_return_rate": 0.3341,
+      "predicted_prob": 0.9199475646018982
+    },
+    {
+      "item_id": 2120,
+      "order_id": 1185,
+      "user_id": 846,
+      "product_id": 115,
+      "purchase_date": "2025-08-05 10:04:00",
+      "sale_price": 76.67,
+      "category": "Sweaters",
+      "department": "Women",
+      "brand": "7 For All Mankind",
+      "retail_price": 80.71,
+      "cost": 33.44,
+      "age": 18,
+      "gender": "M",
+      "country": "United States",
+      "traffic_source": "Search",
+      "account_created_at": "2024-07-20",
+      "num_of_item": 2,
+      "returned": 1,
+      "customer_tenure": 381,
+      "purchase_month": 8,
+      "purchase_day_of_week": 1,
+      "purchase_hour": 10,
+      "weekend_purchase": 0,
+      "price_difference": -4.04,
+      "price_margin_ratio": 0.5638,
+      "previous_purchases": 11,
+      "previous_returns": 9,
+      "historical_return_rate": 0.8182,
+      "average_purchase_price": 64.12,
+      "purchase_frequency": 0.8661,
+      "category_return_rate": 0.3085,
+      "brand_return_rate": 0.4012,
+      "predicted_prob": 0.9180872440338135
+    }
+  ],
+  "eda_summary": {
+    "total_items": 10513,
+    "total_orders": 5959,
+    "total_customers": 808,
+    "overall_return_rate": 0.35831827261485777,
+    "avg_sale_price": 71.94233330162656,
+    "category_stats": [
+      {
+        "category": "Socks & Hosiery",
+        "return_rate": 0.14442413162705667,
+        "count": 547
+      },
+      {
+        "category": "Sleep & Lounge",
+        "return_rate": 0.21733505821474774,
+        "count": 773
+      },
+      {
+        "category": "Accessories",
+        "return_rate": 0.2222222222222222,
+        "count": 522
+      },
+      {
+        "category": "Shorts",
+        "return_rate": 0.2288021534320323,
+        "count": 743
+      },
+      {
+        "category": "Tops & Tees",
+        "return_rate": 0.22966507177033493,
+        "count": 627
+      },
+      {
+        "category": "Fashion Hoodies & Sweatshirts",
+        "return_rate": 0.2520064205457464,
+        "count": 623
+      },
+      {
+        "category": "Active",
+        "return_rate": 0.2710413694721826,
+        "count": 701
+      },
+      {
+        "category": "Intimates",
+        "return_rate": 0.30786773090079816,
+        "count": 877
+      },
+      {
+        "category": "Sweaters",
+        "return_rate": 0.3100263852242744,
+        "count": 758
+      },
+      {
+        "category": "Plus",
+        "return_rate": 0.4118421052631579,
+        "count": 760
+      },
+      {
+        "category": "Swim",
+        "return_rate": 0.4329896907216495,
+        "count": 582
+      },
+      {
+        "category": "Jeans",
+        "return_rate": 0.459915611814346,
+        "count": 711
+      },
+      {
+        "category": "Dresses",
+        "return_rate": 0.5193687230989957,
+        "count": 697
+      },
+      {
+        "category": "Outerwear & Coats",
+        "return_rate": 0.6094986807387863,
+        "count": 758
+      },
+      {
+        "category": "Suits & Sport Coats",
+        "return_rate": 0.6258992805755396,
+        "count": 834
+      }
+    ],
+    "brand_stats": [
+      {
+        "brand": "Guess",
+        "return_rate": 0.42785445420326224,
+        "count": 797,
+        "avg_price": 82.80584692597239
+      },
+      {
+        "brand": "Diesel",
+        "return_rate": 0.41431670281995664,
+        "count": 461,
+        "avg_price": 81.40533622559653
+      },
+      {
+        "brand": "7 For All Mankind",
+        "return_rate": 0.4020501138952164,
+        "count": 878,
+        "avg_price": 74.2688952164009
+      },
+      {
+        "brand": "Michael Kors",
+        "return_rate": 0.390625,
+        "count": 448,
+        "avg_price": 66.01665178571429
+      },
+      {
+        "brand": "Tommy Hilfiger",
+        "return_rate": 0.3788300835654596,
+        "count": 718,
+        "avg_price": 68.70463788300836
+      },
+      {
+        "brand": "Calvin Klein",
+        "return_rate": 0.3745498199279712,
+        "count": 833,
+        "avg_price": 72.49297719087635
+      },
+      {
+        "brand": "Speedo",
+        "return_rate": 0.36675461741424803,
+        "count": 758,
+        "avg_price": 71.21730870712402
+      },
+      {
+        "brand": "Allegra K",
+        "return_rate": 0.36560509554140125,
+        "count": 785,
+        "avg_price": 65.16510828025478
+      },
+      {
+        "brand": "Carhartt",
+        "return_rate": 0.3573529411764706,
+        "count": 680,
+        "avg_price": 77.20705882352942
+      },
+      {
+        "brand": "Hanes",
+        "return_rate": 0.3504273504273504,
+        "count": 585,
+        "avg_price": 84.67200000000001
+      },
+      {
+        "brand": "Ray-Ban",
+        "return_rate": 0.3384879725085911,
+        "count": 582,
+        "avg_price": 79.88213058419244
+      },
+      {
+        "brand": "Nike",
+        "return_rate": 0.33264675592173015,
+        "count": 971,
+        "avg_price": 64.90926879505665
+      },
+      {
+        "brand": "Levi's",
+        "return_rate": 0.32516339869281047,
+        "count": 612,
+        "avg_price": 73.59192810457516
+      },
+      {
+        "brand": "Volcom",
+        "return_rate": 0.31483870967741934,
+        "count": 775,
+        "avg_price": 66.04614193548387
+      },
+      {
+        "brand": "Columbia",
+        "return_rate": 0.23333333333333334,
+        "count": 630,
+        "avg_price": 56.17766666666667
+      }
+    ],
+    "traffic_stats": [
+      {
+        "traffic_source": "Facebook",
+        "return_rate": 0.4063097514340344,
+        "count": 1046
+      },
+      {
+        "traffic_source": "Search",
+        "return_rate": 0.37320859872611467,
+        "count": 5024
+      },
+      {
+        "traffic_source": "Display",
+        "return_rate": 0.36325678496868474,
+        "count": 958
+      },
+      {
+        "traffic_source": "Organic",
+        "return_rate": 0.3217108321710832,
+        "count": 2151
+      },
+      {
+        "traffic_source": "Email",
+        "return_rate": 0.32008995502248877,
+        "count": 1334
+      }
+    ],
+    "monthly_stats": [
+      {
+        "year_month": "2024-12",
+        "return_rate": 0.36153846153846153,
+        "total_items": 780,
+        "returns": 282
+      },
+      {
+        "year_month": "2025-01",
+        "return_rate": 0.35063291139240504,
+        "total_items": 790,
+        "returns": 277
+      },
+      {
+        "year_month": "2025-02",
+        "return_rate": 0.3839541547277937,
+        "total_items": 698,
+        "returns": 268
+      },
+      {
+        "year_month": "2025-03",
+        "return_rate": 0.3850129198966408,
+        "total_items": 774,
+        "returns": 298
+      },
+      {
+        "year_month": "2025-04",
+        "return_rate": 0.3716012084592145,
+        "total_items": 662,
+        "returns": 246
+      },
+      {
+        "year_month": "2025-05",
+        "return_rate": 0.33284457478005863,
+        "total_items": 682,
+        "returns": 227
+      },
+      {
+        "year_month": "2025-06",
+        "return_rate": 0.4063745019920319,
+        "total_items": 502,
+        "returns": 204
+      },
+      {
+        "year_month": "2025-07",
+        "return_rate": 0.3227176220806794,
+        "total_items": 471,
+        "returns": 152
+      },
+      {
+        "year_month": "2025-08",
+        "return_rate": 0.37681159420289856,
+        "total_items": 414,
+        "returns": 156
+      },
+      {
+        "year_month": "2025-09",
+        "return_rate": 0.28150134048257375,
+        "total_items": 373,
+        "returns": 105
+      },
+      {
+        "year_month": "2025-10",
+        "return_rate": 0.3076923076923077,
+        "total_items": 234,
+        "returns": 72
+      },
+      {
+        "year_month": "2025-11",
+        "return_rate": 0.3776595744680851,
+        "total_items": 188,
+        "returns": 71
+      },
+      {
+        "year_month": "2025-12",
+        "return_rate": 0.34328358208955223,
+        "total_items": 134,
+        "returns": 46
+      },
+      {
+        "year_month": "2026-01",
+        "return_rate": 0.36486486486486486,
+        "total_items": 74,
+        "returns": 27
+      },
+      {
+        "year_month": "2026-02",
+        "return_rate": 0.4666666666666667,
+        "total_items": 15,
+        "returns": 7
+      }
+    ]
+  },
+  "segmentation": {
+    "n_clusters": 4,
+    "total_customers_clustered": 808,
+    "silhouette_score_k4": 0.3146,
+    "inertia_k4": 1911.98,
+    "elbow_k_values": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elbow_inertias": [
+      2998.65,
+      2392.75,
+      1911.98,
+      1657.6,
+      1425.45,
+      1264.54,
+      1124.74
+    ],
+    "elbow_silhouettes": [
+      0.3629,
+      0.3075,
+      0.3146,
+      0.2841,
+      0.2919,
+      0.2897,
+      0.2969
+    ],
+    "segments": [
+      {
+        "segment_id": 0,
+        "segment_name": "Frequent Returners (Serial Bracketers)",
+        "behaviour": "Frequent purchases, high return rate",
+        "strategy": "Provide AI virtual fit/sizing assistants at checkout and incentivize store-credit exchanges.",
+        "color": "#f85149",
+        "customer_count": 81,
+        "customer_share": 0.1002,
+        "avg_purchases": 32.43,
+        "avg_returns": 17.23,
+        "avg_return_rate": 0.5763,
+        "avg_purchase_price": 72.38,
+        "avg_total_spend": 2354.06,
+        "avg_purchase_frequency": 1.755,
+        "avg_categories": 12.98
+      },
+      {
+        "segment_id": 1,
+        "segment_name": "Occasional Low-Risk Shoppers",
+        "behaviour": "Infrequent purchases, low return rate",
+        "strategy": "Send personalized re-engagement promotions and cross-category bundle discounts.",
+        "color": "#58a6ff",
+        "customer_count": 281,
+        "customer_share": 0.3478,
+        "avg_purchases": 5.94,
+        "avg_returns": 0.97,
+        "avg_return_rate": 0.1447,
+        "avg_purchase_price": 60.88,
+        "avg_total_spend": 374.22,
+        "avg_purchase_frequency": 0.301,
+        "avg_categories": 4.73
+      },
+      {
+        "segment_id": 2,
+        "segment_name": "High-Risk Occasional Returners",
+        "behaviour": "Infrequent purchases, high return rate",
+        "strategy": "Display verified fit reviews, detailed garment measurements, and gentle return reminders.",
+        "color": "#d29922",
+        "customer_count": 187,
+        "customer_share": 0.2314,
+        "avg_purchases": 6.54,
+        "avg_returns": 4.4,
+        "avg_return_rate": 0.685,
+        "avg_purchase_price": 89.42,
+        "avg_total_spend": 557.26,
+        "avg_purchase_frequency": 0.332,
+        "avg_categories": 5.0
+      },
+      {
+        "segment_id": 3,
+        "segment_name": "Loyal Customers",
+        "behaviour": "Frequent purchases, low return rate",
+        "strategy": "Reward with VIP loyalty tiers, free expedited shipping, and early product drops.",
+        "color": "#3fb950",
+        "customer_count": 259,
+        "customer_share": 0.3205,
+        "avg_purchases": 19.28,
+        "avg_returns": 4.93,
+        "avg_return_rate": 0.2657,
+        "avg_purchase_price": 71.38,
+        "avg_total_spend": 1375.62,
+        "avg_purchase_frequency": 1.002,
+        "avg_categories": 10.78
+      }
+    ],
+    "persona_map": {
+      "3": {
+        "name": "Loyal Customers",
+        "behaviour": "Frequent purchases, low return rate",
+        "strategy": "Reward with VIP loyalty tiers, free expedited shipping, and early product drops.",
+        "color": "#3fb950"
+      },
+      "0": {
+        "name": "Frequent Returners (Serial Bracketers)",
+        "behaviour": "Frequent purchases, high return rate",
+        "strategy": "Provide AI virtual fit/sizing assistants at checkout and incentivize store-credit exchanges.",
+        "color": "#f85149"
+      },
+      "1": {
+        "name": "Occasional Low-Risk Shoppers",
+        "behaviour": "Infrequent purchases, low return rate",
+        "strategy": "Send personalized re-engagement promotions and cross-category bundle discounts.",
+        "color": "#58a6ff"
+      },
+      "2": {
+        "name": "High-Risk Occasional Returners",
+        "behaviour": "Infrequent purchases, high return rate",
+        "strategy": "Display verified fit reviews, detailed garment measurements, and gentle return reminders.",
+        "color": "#d29922"
+      }
+    }
+  },
+  "database_counts": {
+    "customers": 850,
+    "products": 400,
+    "customer_segments": 808,
+    "model_metrics": 4,
+    "predictions": 12
+  }
+}

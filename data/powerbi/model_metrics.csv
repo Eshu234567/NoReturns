@@ -1,0 +1,5 @@
+model_name,accuracy,precision,recall,f1,roc_auc,pr_auc,brier_score
+Logistic Regression,0.7711,0.6436,0.7175,0.6785,0.8283,0.7309,0.1611
+Decision Tree,0.7514,0.6213,0.6704,0.6449,0.8091,0.685,0.1698
+Random Forest,0.7743,0.6414,0.7476,0.6904,0.8267,0.7218,0.1607
+XGBoost,0.7666,0.6338,0.7269,0.6772,0.831,0.7184,0.1585

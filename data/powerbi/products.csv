@@ -1,0 +1,401 @@
+product_id,category,department,brand,price,cost
+1,Outerwear & Coats,Women,Carhartt,95.72,58.3
+2,Swim,Women,Speedo,82.69,38.23
+3,Plus,Women,Guess,106.52,53.74
+4,Sleep & Lounge,Women,Volcom,42.34,24.62
+5,Tops & Tees,Women,Allegra K,49.59,22.39
+6,Intimates,Women,Tommy Hilfiger,50.33,23.59
+7,Dresses,Women,Diesel,40.15,24.53
+8,Suits & Sport Coats,Men,Guess,194.43,101.81
+9,Sleep & Lounge,Women,Carhartt,54.99,28.16
+10,Dresses,Women,Guess,80.61,49.43
+11,Shorts,Men,7 For All Mankind,48.73,26.36
+12,Swim,Women,Carhartt,59.56,26.75
+13,Suits & Sport Coats,Men,Volcom,102.23,47.44
+14,Tops & Tees,Women,Allegra K,25.4,13.69
+15,Sweaters,Women,Volcom,100.93,45.69
+16,Sleep & Lounge,Women,Tommy Hilfiger,41.64,22.52
+17,Intimates,Women,7 For All Mankind,27.46,16.56
+18,Tops & Tees,Women,Guess,33.28,13.45
+19,Tops & Tees,Women,7 For All Mankind,25.34,15.3
+20,Jeans,Men,Ray-Ban,68.48,36.91
+21,Swim,Women,Ray-Ban,40.15,17.13
+22,Jeans,Men,Nike,128.53,53.41
+23,Socks & Hosiery,Underwear,7 For All Mankind,8.32,4.16
+24,Swim,Women,Hanes,86.08,39.45
+25,Sweaters,Women,Carhartt,44.61,27.47
+26,Socks & Hosiery,Underwear,7 For All Mankind,19.5,11.39
+27,Accessories,Women,Speedo,44.34,24.28
+28,Shorts,Men,Tommy Hilfiger,38.54,17.65
+29,Jeans,Men,Ray-Ban,113.11,62.44
+30,Fashion Hoodies & Sweatshirts,Men,Calvin Klein,87.04,44.95
+31,Fashion Hoodies & Sweatshirts,Men,Nike,47.68,23.72
+32,Suits & Sport Coats,Men,Speedo,206.61,99.67
+33,Plus,Women,Ray-Ban,102.25,53.2
+34,Sleep & Lounge,Women,Diesel,25.47,13.16
+35,Swim,Women,Hanes,71.18,42.68
+36,Suits & Sport Coats,Men,7 For All Mankind,168.61,87.32
+37,Suits & Sport Coats,Men,Tommy Hilfiger,180.25,91.49
+38,Socks & Hosiery,Underwear,Levi's,9.14,5.44
+39,Outerwear & Coats,Women,Ray-Ban,206.11,105.43
+40,Sleep & Lounge,Women,Ray-Ban,52.83,20.81
+41,Plus,Women,Guess,85.83,41.46
+42,Tops & Tees,Women,Guess,47.78,18.7
+43,Fashion Hoodies & Sweatshirts,Men,Levi's,72.65,32.61
+44,Sleep & Lounge,Women,Nike,57.59,30.55
+45,Plus,Women,Guess,54.28,26.36
+46,Suits & Sport Coats,Men,Carhartt,248.77,130.69
+47,Jeans,Men,Columbia,51.53,25.06
+48,Shorts,Men,Speedo,35.41,18.91
+49,Dresses,Women,Volcom,126.04,48.21
+50,Outerwear & Coats,Women,Guess,159.19,88.57
+51,Intimates,Women,Columbia,58.44,23.03
+52,Tops & Tees,Women,Nike,30.75,14.79
+53,Shorts,Men,Nike,29.73,14.3
+54,Swim,Women,Nike,34.62,14.1
+55,Outerwear & Coats,Women,Guess,168.65,74.71
+56,Jeans,Men,Speedo,112.58,44.08
+57,Sweaters,Women,7 For All Mankind,77.2,36.59
+58,Jeans,Men,Speedo,120.71,68.58
+59,Active,Men,Nike,47.53,25.16
+60,Suits & Sport Coats,Men,Diesel,133.23,69.19
+61,Tops & Tees,Women,7 For All Mankind,21.41,10.37
+62,Fashion Hoodies & Sweatshirts,Men,Volcom,40.96,24.25
+63,Suits & Sport Coats,Men,Nike,174.53,91.07
+64,Active,Men,Tommy Hilfiger,46.62,20.95
+65,Outerwear & Coats,Women,7 For All Mankind,96.45,57.76
+66,Suits & Sport Coats,Men,Hanes,241.9,99.66
+67,Intimates,Women,Volcom,57.34,27.55
+68,Intimates,Women,Nike,20.77,10.53
+69,Tops & Tees,Women,Calvin Klein,23.46,10.1
+70,Intimates,Women,Levi's,54.8,24.21
+71,Tops & Tees,Women,Hanes,55.46,29.82
+72,Outerwear & Coats,Women,Allegra K,194.0,102.36
+73,Sleep & Lounge,Women,Guess,68.44,31.95
+74,Active,Men,Speedo,57.95,29.2
+75,Shorts,Men,Columbia,60.86,25.54
+76,Shorts,Men,Speedo,46.86,26.29
+77,Suits & Sport Coats,Men,Volcom,160.31,94.3
+78,Plus,Women,Michael Kors,66.71,28.12
+79,Tops & Tees,Women,Carhartt,42.53,20.45
+80,Sweaters,Women,Volcom,36.14,14.34
+81,Suits & Sport Coats,Men,Tommy Hilfiger,127.1,71.77
+82,Plus,Women,Guess,110.82,56.62
+83,Swim,Women,Calvin Klein,36.86,18.73
+84,Outerwear & Coats,Women,Hanes,197.62,110.64
+85,Sleep & Lounge,Women,Calvin Klein,39.55,16.2
+86,Suits & Sport Coats,Men,7 For All Mankind,261.13,152.76
+87,Shorts,Men,Diesel,24.31,14.04
+88,Accessories,Women,Allegra K,16.18,6.39
+89,Socks & Hosiery,Underwear,Columbia,20.9,10.63
+90,Shorts,Men,Michael Kors,39.83,23.78
+91,Accessories,Women,Hanes,48.09,18.94
+92,Socks & Hosiery,Underwear,Calvin Klein,18.47,10.44
+93,Intimates,Women,Diesel,47.52,29.27
+94,Jeans,Men,Diesel,110.17,44.62
+95,Plus,Women,Levi's,51.86,29.99
+96,Dresses,Women,Nike,179.55,72.47
+97,Sleep & Lounge,Women,Columbia,30.02,16.91
+98,Jeans,Men,Ray-Ban,51.11,20.26
+99,Swim,Women,7 For All Mankind,87.77,50.21
+100,Dresses,Women,Carhartt,163.42,87.61
+101,Shorts,Men,Guess,35.87,21.43
+102,Jeans,Men,Ray-Ban,73.38,32.74
+103,Jeans,Men,Allegra K,129.21,70.21
+104,Tops & Tees,Women,Carhartt,55.62,23.22
+105,Intimates,Women,Diesel,67.61,35.63
+106,Tops & Tees,Women,Hanes,46.06,27.61
+107,Active,Men,Carhartt,47.85,26.45
+108,Shorts,Men,Carhartt,49.53,28.19
+109,Fashion Hoodies & Sweatshirts,Men,Hanes,83.82,45.53
+110,Sweaters,Women,Ray-Ban,40.07,16.99
+111,Fashion Hoodies & Sweatshirts,Men,Speedo,87.24,53.43
+112,Jeans,Men,Guess,136.9,53.23
+113,Swim,Women,Michael Kors,54.86,30.85
+114,Accessories,Women,Allegra K,44.37,17.78
+115,Sweaters,Women,7 For All Mankind,80.71,33.44
+116,Jeans,Men,Carhartt,91.85,40.19
+117,Outerwear & Coats,Women,Calvin Klein,73.24,29.24
+118,Socks & Hosiery,Underwear,Guess,23.49,13.12
+119,Suits & Sport Coats,Men,Nike,267.05,131.6
+120,Jeans,Men,Levi's,84.26,39.27
+121,Accessories,Women,Allegra K,38.5,17.88
+122,Tops & Tees,Women,Allegra K,49.34,28.24
+123,Active,Men,Volcom,77.55,33.99
+124,Sleep & Lounge,Women,Volcom,51.35,22.27
+125,Suits & Sport Coats,Men,7 For All Mankind,97.14,53.42
+126,Fashion Hoodies & Sweatshirts,Men,Speedo,62.94,34.85
+127,Plus,Women,Carhartt,42.45,26.27
+128,Shorts,Men,Diesel,64.76,31.84
+129,Swim,Women,Volcom,86.29,37.83
+130,Accessories,Women,Tommy Hilfiger,43.72,25.84
+131,Plus,Women,Hanes,104.25,59.93
+132,Outerwear & Coats,Women,Michael Kors,136.77,78.89
+133,Dresses,Women,Calvin Klein,136.7,56.29
+134,Accessories,Women,Volcom,16.91,9.56
+135,Outerwear & Coats,Women,Levi's,161.95,81.73
+136,Sleep & Lounge,Women,Volcom,70.36,37.87
+137,Outerwear & Coats,Women,Nike,126.4,60.59
+138,Intimates,Women,Volcom,50.26,28.27
+139,Accessories,Women,7 For All Mankind,36.27,18.21
+140,Active,Men,7 For All Mankind,68.61,37.68
+141,Suits & Sport Coats,Men,7 For All Mankind,247.77,97.87
+142,Sweaters,Women,7 For All Mankind,91.62,46.11
+143,Plus,Women,Tommy Hilfiger,41.35,22.45
+144,Plus,Women,Ray-Ban,95.91,48.5
+145,Swim,Women,Levi's,81.6,36.89
+146,Fashion Hoodies & Sweatshirts,Men,Calvin Klein,42.11,19.55
+147,Intimates,Women,Columbia,40.5,22.15
+148,Swim,Women,Ray-Ban,84.96,46.98
+149,Accessories,Women,Carhartt,19.48,9.11
+150,Dresses,Women,Carhartt,62.18,33.88
+151,Socks & Hosiery,Underwear,Nike,12.22,6.18
+152,Dresses,Women,Tommy Hilfiger,150.86,81.62
+153,Suits & Sport Coats,Men,Guess,146.69,67.46
+154,Active,Men,Allegra K,64.2,32.86
+155,Sweaters,Women,Levi's,42.23,24.91
+156,Dresses,Women,Diesel,111.77,55.17
+157,Shorts,Men,Tommy Hilfiger,30.53,14.36
+158,Jeans,Men,Ray-Ban,76.62,34.09
+159,Intimates,Women,Columbia,48.37,23.75
+160,Jeans,Men,Tommy Hilfiger,129.47,78.45
+161,Sweaters,Women,Allegra K,51.46,20.79
+162,Sleep & Lounge,Women,Allegra K,64.27,39.77
+163,Dresses,Women,Guess,160.9,62.06
+164,Outerwear & Coats,Women,Carhartt,103.95,40.58
+165,Plus,Women,Columbia,104.77,54.43
+166,Outerwear & Coats,Women,Hanes,144.63,74.21
+167,Sleep & Lounge,Women,Speedo,37.62,19.73
+168,Active,Men,7 For All Mankind,26.84,14.36
+169,Sleep & Lounge,Women,Levi's,61.72,33.42
+170,Swim,Women,Guess,51.59,29.83
+171,Dresses,Women,Ray-Ban,140.18,57.58
+172,Intimates,Women,7 For All Mankind,29.76,15.86
+173,Plus,Women,Diesel,59.6,24.36
+174,Sleep & Lounge,Women,Allegra K,32.75,13.75
+175,Suits & Sport Coats,Men,Ray-Ban,180.78,95.05
+176,Active,Men,Ray-Ban,35.58,19.6
+177,Fashion Hoodies & Sweatshirts,Men,7 For All Mankind,46.86,21.31
+178,Active,Men,Columbia,38.41,21.83
+179,Swim,Women,Tommy Hilfiger,92.39,46.03
+180,Sweaters,Women,Calvin Klein,38.15,16.88
+181,Shorts,Men,Levi's,28.8,16.77
+182,Jeans,Men,Michael Kors,53.06,32.47
+183,Sweaters,Women,Volcom,79.14,39.91
+184,Suits & Sport Coats,Men,Allegra K,251.0,97.04
+185,Outerwear & Coats,Women,Calvin Klein,185.46,75.66
+186,Outerwear & Coats,Women,Tommy Hilfiger,195.32,99.03
+187,Tops & Tees,Women,Michael Kors,20.57,11.93
+188,Outerwear & Coats,Women,Tommy Hilfiger,69.23,28.61
+189,Sweaters,Women,Michael Kors,94.84,46.62
+190,Fashion Hoodies & Sweatshirts,Men,Columbia,82.88,44.13
+191,Sleep & Lounge,Women,Guess,56.18,25.29
+192,Outerwear & Coats,Women,Guess,85.72,52.35
+193,Active,Men,Calvin Klein,31.29,15.86
+194,Outerwear & Coats,Women,Calvin Klein,107.25,47.55
+195,Active,Men,Speedo,60.68,34.68
+196,Tops & Tees,Women,Speedo,50.64,29.8
+197,Plus,Women,Levi's,59.9,29.46
+198,Active,Men,Nike,25.56,14.29
+199,Intimates,Women,Speedo,35.12,18.08
+200,Dresses,Women,Michael Kors,63.7,36.73
+201,Jeans,Men,7 For All Mankind,122.64,72.43
+202,Jeans,Men,Hanes,49.36,30.51
+203,Sweaters,Women,Nike,53.58,24.34
+204,Dresses,Women,Speedo,74.91,33.28
+205,Outerwear & Coats,Women,Allegra K,150.66,65.92
+206,Swim,Women,Nike,55.6,29.88
+207,Intimates,Women,Calvin Klein,61.8,33.76
+208,Socks & Hosiery,Underwear,Tommy Hilfiger,18.1,7.52
+209,Jeans,Men,Calvin Klein,122.53,47.66
+210,Sleep & Lounge,Women,Volcom,38.21,15.04
+211,Swim,Women,Hanes,73.38,34.37
+212,Active,Men,Nike,64.12,29.71
+213,Suits & Sport Coats,Men,7 For All Mankind,176.59,86.51
+214,Active,Men,Volcom,27.73,13.4
+215,Plus,Women,Tommy Hilfiger,89.49,45.73
+216,Accessories,Women,Ray-Ban,15.24,8.23
+217,Fashion Hoodies & Sweatshirts,Men,Carhartt,48.53,18.61
+218,Shorts,Men,Levi's,28.69,14.33
+219,Accessories,Women,Columbia,25.35,13.86
+220,Dresses,Women,Hanes,73.69,41.67
+221,Sweaters,Women,Columbia,56.49,29.88
+222,Outerwear & Coats,Women,Carhartt,188.88,89.25
+223,Accessories,Women,Calvin Klein,14.01,7.12
+224,Active,Men,Michael Kors,84.72,51.9
+225,Shorts,Men,Guess,31.5,17.68
+226,Fashion Hoodies & Sweatshirts,Men,Allegra K,50.7,21.22
+227,Suits & Sport Coats,Men,Levi's,216.52,108.31
+228,Dresses,Women,Levi's,115.49,66.82
+229,Intimates,Women,Tommy Hilfiger,36.83,19.89
+230,Suits & Sport Coats,Men,Hanes,159.58,62.28
+231,Outerwear & Coats,Women,Allegra K,123.59,75.14
+232,Suits & Sport Coats,Men,Hanes,181.82,73.81
+233,Sleep & Lounge,Women,Calvin Klein,59.39,36.3
+234,Swim,Women,Guess,89.02,46.05
+235,Intimates,Women,7 For All Mankind,38.81,20.16
+236,Active,Men,Michael Kors,73.96,43.39
+237,Socks & Hosiery,Underwear,Columbia,21.92,10.73
+238,Shorts,Men,7 For All Mankind,27.11,14.01
+239,Jeans,Men,Carhartt,59.86,23.62
+240,Tops & Tees,Women,Hanes,38.94,20.92
+241,Active,Men,Volcom,76.25,43.3
+242,Swim,Women,Tommy Hilfiger,85.72,48.21
+243,Fashion Hoodies & Sweatshirts,Men,Guess,72.19,27.61
+244,Outerwear & Coats,Women,Diesel,162.05,66.26
+245,Accessories,Women,Nike,14.52,6.06
+246,Socks & Hosiery,Underwear,Volcom,22.0,12.29
+247,Outerwear & Coats,Women,Calvin Klein,212.06,130.41
+248,Tops & Tees,Women,Calvin Klein,55.52,22.87
+249,Shorts,Men,Calvin Klein,59.77,34.74
+250,Jeans,Men,Diesel,127.75,53.2
+251,Sweaters,Women,Columbia,43.76,26.33
+252,Swim,Women,Guess,41.3,19.35
+253,Jeans,Men,Speedo,88.32,36.2
+254,Socks & Hosiery,Underwear,Allegra K,8.35,5.17
+255,Active,Men,Michael Kors,77.6,46.48
+256,Plus,Women,Speedo,59.19,25.62
+257,Fashion Hoodies & Sweatshirts,Men,Nike,55.55,27.15
+258,Sleep & Lounge,Women,Columbia,25.28,14.33
+259,Intimates,Women,Allegra K,69.83,35.4
+260,Shorts,Men,Allegra K,38.7,18.35
+261,Sweaters,Women,Calvin Klein,42.21,18.74
+262,Active,Men,Nike,55.13,26.66
+263,Socks & Hosiery,Underwear,Volcom,17.27,10.08
+264,Active,Men,Allegra K,38.51,14.89
+265,Tops & Tees,Women,Allegra K,19.61,8.08
+266,Dresses,Women,Calvin Klein,119.87,68.8
+267,Intimates,Women,Nike,64.34,34.26
+268,Shorts,Men,Ray-Ban,39.34,16.41
+269,Suits & Sport Coats,Men,Nike,166.27,76.45
+270,Fashion Hoodies & Sweatshirts,Men,Levi's,82.2,40.84
+271,Active,Men,Calvin Klein,38.57,17.33
+272,Dresses,Women,Levi's,59.11,35.49
+273,Sleep & Lounge,Women,Guess,27.52,10.54
+274,Sleep & Lounge,Women,Guess,34.15,19.62
+275,Socks & Hosiery,Underwear,7 For All Mankind,16.9,8.96
+276,Sweaters,Women,Calvin Klein,61.83,24.51
+277,Swim,Women,7 For All Mankind,85.65,36.49
+278,Jeans,Men,Hanes,48.14,24.91
+279,Accessories,Women,Allegra K,15.58,6.28
+280,Suits & Sport Coats,Men,Guess,242.07,120.55
+281,Sleep & Lounge,Women,Volcom,37.08,17.19
+282,Sleep & Lounge,Women,Allegra K,61.46,24.33
+283,Outerwear & Coats,Women,Michael Kors,83.05,43.84
+284,Sleep & Lounge,Women,Columbia,55.35,33.95
+285,Dresses,Women,Ray-Ban,92.44,36.57
+286,Tops & Tees,Women,Levi's,40.58,21.64
+287,Tops & Tees,Women,Tommy Hilfiger,23.86,12.23
+288,Intimates,Women,Nike,29.89,17.42
+289,Shorts,Men,Nike,57.91,27.98
+290,Sleep & Lounge,Women,Calvin Klein,73.34,45.11
+291,Fashion Hoodies & Sweatshirts,Men,Nike,37.76,17.68
+292,Socks & Hosiery,Underwear,Michael Kors,18.21,7.29
+293,Socks & Hosiery,Underwear,Guess,14.51,6.42
+294,Socks & Hosiery,Underwear,Carhartt,24.18,11.58
+295,Active,Men,Speedo,70.76,33.46
+296,Sweaters,Women,Ray-Ban,44.89,26.36
+297,Intimates,Women,Calvin Klein,20.02,7.88
+298,Plus,Women,Levi's,65.97,35.94
+299,Sleep & Lounge,Women,Speedo,42.09,16.66
+300,Fashion Hoodies & Sweatshirts,Men,Carhartt,49.07,21.53
+301,Sleep & Lounge,Women,Levi's,25.27,12.85
+302,Accessories,Women,Volcom,17.02,7.64
+303,Plus,Women,Columbia,89.5,49.59
+304,Dresses,Women,Diesel,76.88,35.29
+305,Fashion Hoodies & Sweatshirts,Men,Nike,44.81,27.32
+306,Accessories,Women,Michael Kors,20.19,8.56
+307,Plus,Women,Guess,72.83,30.98
+308,Intimates,Women,Calvin Klein,27.84,11.22
+309,Suits & Sport Coats,Men,Levi's,211.63,111.51
+310,Suits & Sport Coats,Men,Calvin Klein,213.53,120.77
+311,Intimates,Women,Tommy Hilfiger,36.32,21.81
+312,Intimates,Women,Tommy Hilfiger,56.66,32.47
+313,Dresses,Women,Michael Kors,140.93,65.68
+314,Sweaters,Women,Tommy Hilfiger,56.23,27.07
+315,Intimates,Women,Calvin Klein,24.85,12.13
+316,Dresses,Women,Speedo,46.04,17.54
+317,Plus,Women,Carhartt,114.18,62.28
+318,Outerwear & Coats,Women,Speedo,152.09,70.24
+319,Dresses,Women,Guess,119.88,71.21
+320,Plus,Women,Speedo,90.45,47.45
+321,Shorts,Men,Hanes,41.79,19.35
+322,Fashion Hoodies & Sweatshirts,Men,Allegra K,71.91,44.26
+323,Socks & Hosiery,Underwear,Nike,15.22,7.22
+324,Suits & Sport Coats,Men,Volcom,171.34,82.61
+325,Tops & Tees,Women,Nike,59.61,32.76
+326,Shorts,Men,Guess,37.44,17.57
+327,Plus,Women,Columbia,71.62,27.85
+328,Suits & Sport Coats,Men,7 For All Mankind,190.29,109.37
+329,Shorts,Men,Speedo,50.4,21.55
+330,Active,Men,Nike,68.68,37.96
+331,Fashion Hoodies & Sweatshirts,Men,Speedo,45.75,24.22
+332,Socks & Hosiery,Underwear,Carhartt,18.39,10.69
+333,Sweaters,Women,Hanes,45.21,19.29
+334,Accessories,Women,7 For All Mankind,32.9,12.85
+335,Intimates,Women,Volcom,40.78,23.21
+336,Plus,Women,Hanes,47.64,23.36
+337,Intimates,Women,Tommy Hilfiger,69.49,34.84
+338,Fashion Hoodies & Sweatshirts,Men,Carhartt,59.9,30.8
+339,Suits & Sport Coats,Men,Speedo,125.34,52.06
+340,Intimates,Women,Michael Kors,53.87,25.59
+341,Shorts,Men,7 For All Mankind,34.47,13.36
+342,Swim,Women,7 For All Mankind,84.99,32.96
+343,Suits & Sport Coats,Men,Carhartt,232.5,109.66
+344,Swim,Women,Calvin Klein,68.91,30.28
+345,Socks & Hosiery,Underwear,Diesel,10.64,5.41
+346,Outerwear & Coats,Women,Carhartt,172.82,73.78
+347,Plus,Women,Hanes,72.09,35.09
+348,Fashion Hoodies & Sweatshirts,Men,Allegra K,42.96,22.15
+349,Outerwear & Coats,Women,Nike,87.62,44.02
+350,Shorts,Men,Columbia,26.88,13.35
+351,Plus,Women,Nike,61.49,30.04
+352,Accessories,Women,Levi's,30.65,18.33
+353,Tops & Tees,Women,Volcom,38.58,22.24
+354,Sweaters,Women,Nike,51.92,24.12
+355,Dresses,Women,Tommy Hilfiger,50.51,24.29
+356,Jeans,Men,Speedo,108.53,63.07
+357,Sweaters,Women,Columbia,77.44,41.32
+358,Shorts,Men,Tommy Hilfiger,29.62,11.52
+359,Jeans,Men,Calvin Klein,120.21,50.5
+360,Intimates,Women,Allegra K,24.56,14.86
+361,Fashion Hoodies & Sweatshirts,Men,Columbia,87.81,46.36
+362,Suits & Sport Coats,Men,Volcom,161.94,93.92
+363,Intimates,Women,Speedo,30.24,14.61
+364,Dresses,Women,Guess,89.98,53.9
+365,Intimates,Women,Allegra K,65.99,35.38
+366,Suits & Sport Coats,Men,Diesel,111.04,55.05
+367,Sweaters,Women,Volcom,53.4,31.63
+368,Active,Men,Levi's,33.3,13.09
+369,Intimates,Women,Nike,55.22,26.99
+370,Swim,Women,Diesel,84.49,33.62
+371,Intimates,Women,Levi's,60.05,23.36
+372,Sweaters,Women,Columbia,37.11,18.21
+373,Suits & Sport Coats,Men,Ray-Ban,132.05,69.0
+374,Shorts,Men,7 For All Mankind,23.11,8.98
+375,Accessories,Women,Tommy Hilfiger,43.27,18.63
+376,Sweaters,Women,Levi's,84.23,47.17
+377,Dresses,Women,Carhartt,48.31,27.28
+378,Sweaters,Women,Michael Kors,55.13,26.1
+379,Fashion Hoodies & Sweatshirts,Men,Nike,35.2,20.46
+380,Jeans,Men,Allegra K,98.27,49.25
+381,Outerwear & Coats,Women,Columbia,215.13,99.02
+382,Sleep & Lounge,Women,Allegra K,69.54,38.44
+383,Jeans,Men,Volcom,133.21,79.64
+384,Active,Men,Allegra K,84.46,34.76
+385,Plus,Women,Nike,102.66,58.83
+386,Suits & Sport Coats,Men,Diesel,212.43,94.94
+387,Tops & Tees,Women,Nike,58.54,25.12
+388,Outerwear & Coats,Women,Volcom,142.43,71.95
+389,Plus,Women,7 For All Mankind,48.76,26.98
+390,Shorts,Men,Carhartt,25.82,14.11
+391,Socks & Hosiery,Underwear,Carhartt,22.43,10.4
+392,Socks & Hosiery,Underwear,Volcom,20.06,8.38
+393,Sweaters,Women,Volcom,98.45,59.91
+394,Jeans,Men,Ray-Ban,59.51,32.5
+395,Sweaters,Women,Calvin Klein,72.94,37.02
+396,Dresses,Women,7 For All Mankind,138.91,69.08
+397,Tops & Tees,Women,Hanes,43.21,18.81
+398,Dresses,Women,Speedo,92.99,54.65
+399,Sleep & Lounge,Women,Speedo,30.5,15.96
+400,Shorts,Men,7 For All Mankind,29.92,17.45
